@@ -1,0 +1,593 @@
+{
+  "events": [
+    {
+      "time": 0,
+      "event": "injection",
+      "scenario": "disconnect",
+      "sender": "U1",
+      "receiver": "D",
+      "kind": "ACK",
+      "job": 1,
+      "attempt": 1,
+      "payload": {
+        "start": 0,
+        "end": 5
+      }
+    },
+    {
+      "time": 0,
+      "event": "link_down",
+      "node": "U1",
+      "until": 9,
+      "job": 1
+    },
+    {
+      "time": 0,
+      "event": "local_book",
+      "node": "U1",
+      "job": 1,
+      "attempt": 1,
+      "start": 0,
+      "end": 5
+    },
+    {
+      "time": 0,
+      "event": "link_drop",
+      "sender": "U1",
+      "receiver": "D",
+      "kind": "START",
+      "job": 1,
+      "attempt": 1
+    },
+    {
+      "time": 0,
+      "event": "local_start",
+      "node": "U1",
+      "job": 1,
+      "attempt": 1
+    },
+    {
+      "time": 5,
+      "event": "link_drop",
+      "sender": "U1",
+      "receiver": "D",
+      "kind": "FINISH",
+      "job": 1,
+      "attempt": 1
+    },
+    {
+      "time": 5,
+      "event": "local_finish",
+      "node": "U1",
+      "job": 1,
+      "attempt": 1
+    },
+    {
+      "time": 6,
+      "event": "finish_timeout",
+      "job": 1,
+      "attempt": 1
+    },
+    {
+      "time": 6,
+      "event": "status_query",
+      "job": 1,
+      "attempt": 1,
+      "node": "U1"
+    },
+    {
+      "time": 6,
+      "event": "link_drop",
+      "sender": "D",
+      "receiver": "U1",
+      "kind": "STATUS_REQUEST",
+      "job": 1,
+      "attempt": 1
+    },
+    {
+      "time": 7,
+      "event": "status_query",
+      "job": 1,
+      "attempt": 1,
+      "node": "U1"
+    },
+    {
+      "time": 7,
+      "event": "link_drop",
+      "sender": "D",
+      "receiver": "U1",
+      "kind": "STATUS_REQUEST",
+      "job": 1,
+      "attempt": 1
+    },
+    {
+      "time": 8,
+      "event": "status_query",
+      "job": 1,
+      "attempt": 1,
+      "node": "U1"
+    },
+    {
+      "time": 8,
+      "event": "link_drop",
+      "sender": "D",
+      "receiver": "U1",
+      "kind": "STATUS_REQUEST",
+      "job": 1,
+      "attempt": 1
+    },
+    {
+      "time": 9,
+      "event": "link_up",
+      "node": "U1"
+    },
+    {
+      "time": 9,
+      "event": "status_query",
+      "job": 1,
+      "attempt": 1,
+      "node": "U1"
+    },
+    {
+      "time": 9,
+      "event": "local_status",
+      "node": "U1",
+      "job": 1,
+      "attempt": 1,
+      "status": "finished"
+    },
+    {
+      "time": 9,
+      "event": "status_verified",
+      "job": 1,
+      "attempt": 1,
+      "status": "finished"
+    },
+    {
+      "time": 25,
+      "event": "local_book",
+      "node": "U1",
+      "job": 2,
+      "attempt": 1,
+      "start": 25,
+      "end": 29
+    },
+    {
+      "time": 25,
+      "event": "local_start",
+      "node": "U1",
+      "job": 2,
+      "attempt": 1
+    },
+    {
+      "time": 29,
+      "event": "local_finish",
+      "node": "U1",
+      "job": 2,
+      "attempt": 1
+    }
+  ],
+  "messages": [
+    {
+      "seq": 0,
+      "sent": 0,
+      "delivered": 0,
+      "sender": "D",
+      "receiver": "U1",
+      "kind": "CFP",
+      "job": 1,
+      "attempt": 1,
+      "bytes": 104,
+      "payload": {
+        "id": 1,
+        "r": 0,
+        "m": 8,
+        "p": 5,
+        "d": 45
+      }
+    },
+    {
+      "seq": 1,
+      "sent": 0,
+      "delivered": 0,
+      "sender": "D",
+      "receiver": "U2",
+      "kind": "CFP",
+      "job": 1,
+      "attempt": 1,
+      "bytes": 104,
+      "payload": {
+        "id": 1,
+        "r": 0,
+        "m": 8,
+        "p": 5,
+        "d": 45
+      }
+    },
+    {
+      "seq": 2,
+      "sent": 0,
+      "delivered": 0,
+      "sender": "U1",
+      "receiver": "D",
+      "kind": "PROPOSE",
+      "job": 1,
+      "attempt": 1,
+      "bytes": 94,
+      "payload": {
+        "start": 0,
+        "end": 5
+      }
+    },
+    {
+      "seq": 3,
+      "sent": 0,
+      "delivered": 0,
+      "sender": "U2",
+      "receiver": "D",
+      "kind": "PROPOSE",
+      "job": 1,
+      "attempt": 1,
+      "bytes": 94,
+      "payload": {
+        "start": 0,
+        "end": 5
+      }
+    },
+    {
+      "seq": 4,
+      "sent": 0,
+      "delivered": 0,
+      "sender": "D",
+      "receiver": "U2",
+      "kind": "REJECT_PROPOSAL",
+      "job": 1,
+      "attempt": 1,
+      "bytes": 85,
+      "payload": {}
+    },
+    {
+      "seq": 5,
+      "sent": 0,
+      "delivered": 0,
+      "sender": "D",
+      "receiver": "U1",
+      "kind": "ACCEPT_PROPOSAL",
+      "job": 1,
+      "attempt": 1,
+      "bytes": 134,
+      "payload": {
+        "id": 1,
+        "r": 0,
+        "m": 8,
+        "p": 5,
+        "d": 45,
+        "start": 0,
+        "end": 5
+      }
+    },
+    {
+      "seq": 6,
+      "sent": 0,
+      "delivered": 0,
+      "sender": "U1",
+      "receiver": "D",
+      "kind": "ACK",
+      "job": 1,
+      "attempt": 1,
+      "bytes": 90,
+      "payload": {
+        "start": 0,
+        "end": 5
+      }
+    },
+    {
+      "seq": 7,
+      "sent": 0,
+      "delivered": null,
+      "sender": "U1",
+      "receiver": "D",
+      "kind": "START",
+      "job": 1,
+      "attempt": 1,
+      "bytes": 83,
+      "payload": {
+        "time": 0
+      },
+      "outcome": "dropped"
+    },
+    {
+      "seq": 8,
+      "sent": 5,
+      "delivered": null,
+      "sender": "U1",
+      "receiver": "D",
+      "kind": "FINISH",
+      "job": 1,
+      "attempt": 1,
+      "bytes": 84,
+      "payload": {
+        "time": 5
+      },
+      "outcome": "dropped"
+    },
+    {
+      "seq": 9,
+      "sent": 6,
+      "delivered": null,
+      "sender": "D",
+      "receiver": "U1",
+      "kind": "STATUS_REQUEST",
+      "job": 1,
+      "attempt": 1,
+      "bytes": 84,
+      "payload": {},
+      "outcome": "dropped"
+    },
+    {
+      "seq": 10,
+      "sent": 7,
+      "delivered": null,
+      "sender": "D",
+      "receiver": "U1",
+      "kind": "STATUS_REQUEST",
+      "job": 1,
+      "attempt": 1,
+      "bytes": 84,
+      "payload": {},
+      "outcome": "dropped"
+    },
+    {
+      "seq": 11,
+      "sent": 8,
+      "delivered": null,
+      "sender": "D",
+      "receiver": "U1",
+      "kind": "STATUS_REQUEST",
+      "job": 1,
+      "attempt": 1,
+      "bytes": 84,
+      "payload": {},
+      "outcome": "dropped"
+    },
+    {
+      "seq": 12,
+      "sent": 9,
+      "delivered": 9,
+      "sender": "D",
+      "receiver": "U1",
+      "kind": "STATUS_REQUEST",
+      "job": 1,
+      "attempt": 1,
+      "bytes": 84,
+      "payload": {}
+    },
+    {
+      "seq": 13,
+      "sent": 9,
+      "delivered": 9,
+      "sender": "U1",
+      "receiver": "D",
+      "kind": "STATUS_REPLY",
+      "job": 1,
+      "attempt": 1,
+      "bytes": 132,
+      "payload": {
+        "status": "finished",
+        "observed": 9,
+        "start": 0,
+        "end": 5
+      }
+    },
+    {
+      "seq": 14,
+      "sent": 25,
+      "delivered": 25,
+      "sender": "D",
+      "receiver": "U1",
+      "kind": "CFP",
+      "job": 2,
+      "attempt": 1,
+      "bytes": 105,
+      "payload": {
+        "id": 2,
+        "r": 25,
+        "m": 8,
+        "p": 4,
+        "d": 50
+      }
+    },
+    {
+      "seq": 15,
+      "sent": 25,
+      "delivered": 25,
+      "sender": "D",
+      "receiver": "U2",
+      "kind": "CFP",
+      "job": 2,
+      "attempt": 1,
+      "bytes": 105,
+      "payload": {
+        "id": 2,
+        "r": 25,
+        "m": 8,
+        "p": 4,
+        "d": 50
+      }
+    },
+    {
+      "seq": 16,
+      "sent": 25,
+      "delivered": 25,
+      "sender": "U1",
+      "receiver": "D",
+      "kind": "PROPOSE",
+      "job": 2,
+      "attempt": 1,
+      "bytes": 96,
+      "payload": {
+        "start": 25,
+        "end": 29
+      }
+    },
+    {
+      "seq": 17,
+      "sent": 25,
+      "delivered": 25,
+      "sender": "U2",
+      "receiver": "D",
+      "kind": "PROPOSE",
+      "job": 2,
+      "attempt": 1,
+      "bytes": 96,
+      "payload": {
+        "start": 25,
+        "end": 29
+      }
+    },
+    {
+      "seq": 18,
+      "sent": 25,
+      "delivered": 25,
+      "sender": "D",
+      "receiver": "U2",
+      "kind": "REJECT_PROPOSAL",
+      "job": 2,
+      "attempt": 1,
+      "bytes": 85,
+      "payload": {}
+    },
+    {
+      "seq": 19,
+      "sent": 25,
+      "delivered": 25,
+      "sender": "D",
+      "receiver": "U1",
+      "kind": "ACCEPT_PROPOSAL",
+      "job": 2,
+      "attempt": 1,
+      "bytes": 137,
+      "payload": {
+        "id": 2,
+        "r": 25,
+        "m": 8,
+        "p": 4,
+        "d": 50,
+        "start": 25,
+        "end": 29
+      }
+    },
+    {
+      "seq": 20,
+      "sent": 25,
+      "delivered": 25,
+      "sender": "U1",
+      "receiver": "D",
+      "kind": "ACK",
+      "job": 2,
+      "attempt": 1,
+      "bytes": 92,
+      "payload": {
+        "start": 25,
+        "end": 29
+      }
+    },
+    {
+      "seq": 21,
+      "sent": 25,
+      "delivered": 25,
+      "sender": "U1",
+      "receiver": "D",
+      "kind": "START",
+      "job": 2,
+      "attempt": 1,
+      "bytes": 84,
+      "payload": {
+        "time": 25
+      }
+    },
+    {
+      "seq": 22,
+      "sent": 29,
+      "delivered": 29,
+      "sender": "U1",
+      "receiver": "D",
+      "kind": "FINISH",
+      "job": 2,
+      "attempt": 1,
+      "bytes": 85,
+      "payload": {
+        "time": 29
+      }
+    }
+  ],
+  "records": {
+    "1": {
+      "status": "finished",
+      "node": "U1",
+      "start": 0,
+      "end": 5
+    },
+    "2": {
+      "status": "finished",
+      "node": "U1",
+      "start": 25,
+      "end": 29
+    }
+  },
+  "physical": [
+    {
+      "job": 1,
+      "attempt": 1,
+      "node": "U1",
+      "memory": 8,
+      "start": 0,
+      "end": 5,
+      "status": "finished",
+      "started": 0,
+      "finished": 5
+    },
+    {
+      "job": 2,
+      "attempt": 1,
+      "node": "U1",
+      "memory": 8,
+      "start": 25,
+      "end": 29,
+      "status": "finished",
+      "started": 25,
+      "finished": 29
+    }
+  ],
+  "jobs": [
+    {
+      "id": 1,
+      "r": 0,
+      "m": 8,
+      "p": 5,
+      "d": 45
+    },
+    {
+      "id": 2,
+      "r": 25,
+      "m": 8,
+      "p": 4,
+      "d": 50
+    }
+  ],
+  "nodes": [
+    {
+      "id": 1,
+      "memory": 8,
+      "available": true,
+      "occupied": []
+    },
+    {
+      "id": 2,
+      "memory": 8,
+      "available": true,
+      "occupied": []
+    }
+  ],
+  "horizon": 74
+}

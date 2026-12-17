@@ -1,0 +1,685 @@
+[
+  {
+    "time": 40,
+    "selected": 8,
+    "fifo_choice": 8,
+    "competitors": [
+      18
+    ],
+    "pending": [
+      {
+        "id": 8,
+        "slack": 18
+      },
+      {
+        "id": 18,
+        "slack": 24
+      }
+    ]
+  },
+  {
+    "time": 68,
+    "selected": 12,
+    "fifo_choice": 12,
+    "competitors": [
+      16
+    ],
+    "pending": [
+      {
+        "id": 12,
+        "slack": 3
+      },
+      {
+        "id": 16,
+        "slack": 5
+      }
+    ]
+  },
+  {
+    "time": 69,
+    "selected": 12,
+    "fifo_choice": 12,
+    "competitors": [
+      16,
+      27
+    ],
+    "pending": [
+      {
+        "id": 12,
+        "slack": 2
+      },
+      {
+        "id": 16,
+        "slack": 4
+      },
+      {
+        "id": 27,
+        "slack": 17
+      }
+    ]
+  },
+  {
+    "time": 69,
+    "selected": 16,
+    "fifo_choice": 16,
+    "competitors": [
+      27
+    ],
+    "pending": [
+      {
+        "id": 16,
+        "slack": 4
+      },
+      {
+        "id": 27,
+        "slack": 17
+      }
+    ]
+  },
+  {
+    "time": 70,
+    "selected": 12,
+    "fifo_choice": 12,
+    "competitors": [
+      2,
+      16,
+      26
+    ],
+    "pending": [
+      {
+        "id": 12,
+        "slack": 1
+      },
+      {
+        "id": 16,
+        "slack": 3
+      },
+      {
+        "id": 2,
+        "slack": 8
+      },
+      {
+        "id": 26,
+        "slack": 21
+      }
+    ]
+  },
+  {
+    "time": 70,
+    "selected": 16,
+    "fifo_choice": 16,
+    "competitors": [
+      2,
+      26
+    ],
+    "pending": [
+      {
+        "id": 16,
+        "slack": 3
+      },
+      {
+        "id": 2,
+        "slack": 8
+      },
+      {
+        "id": 26,
+        "slack": 21
+      }
+    ]
+  },
+  {
+    "time": 70,
+    "selected": 2,
+    "fifo_choice": 2,
+    "competitors": [
+      26
+    ],
+    "pending": [
+      {
+        "id": 2,
+        "slack": 8
+      },
+      {
+        "id": 26,
+        "slack": 21
+      }
+    ]
+  },
+  {
+    "time": 71,
+    "selected": 12,
+    "fifo_choice": 12,
+    "competitors": [
+      16
+    ],
+    "pending": [
+      {
+        "id": 12,
+        "slack": 0
+      },
+      {
+        "id": 16,
+        "slack": 2
+      }
+    ]
+  },
+  {
+    "time": 72,
+    "selected": 16,
+    "fifo_choice": 16,
+    "competitors": [
+      4
+    ],
+    "pending": [
+      {
+        "id": 16,
+        "slack": 1
+      },
+      {
+        "id": 4,
+        "slack": 5
+      }
+    ]
+  },
+  {
+    "time": 78,
+    "selected": 1,
+    "fifo_choice": 1,
+    "competitors": [
+      9
+    ],
+    "pending": [
+      {
+        "id": 1,
+        "slack": 30
+      },
+      {
+        "id": 9,
+        "slack": 5
+      }
+    ]
+  },
+  {
+    "time": 79,
+    "selected": 1,
+    "fifo_choice": 1,
+    "competitors": [
+      9
+    ],
+    "pending": [
+      {
+        "id": 1,
+        "slack": 29
+      },
+      {
+        "id": 9,
+        "slack": 4
+      }
+    ]
+  },
+  {
+    "time": 80,
+    "selected": 1,
+    "fifo_choice": 1,
+    "competitors": [
+      9
+    ],
+    "pending": [
+      {
+        "id": 1,
+        "slack": 28
+      },
+      {
+        "id": 9,
+        "slack": 3
+      }
+    ]
+  },
+  {
+    "time": 81,
+    "selected": 1,
+    "fifo_choice": 1,
+    "competitors": [
+      9
+    ],
+    "pending": [
+      {
+        "id": 1,
+        "slack": 27
+      },
+      {
+        "id": 9,
+        "slack": 2
+      }
+    ]
+  },
+  {
+    "time": 82,
+    "selected": 1,
+    "fifo_choice": 1,
+    "competitors": [
+      9
+    ],
+    "pending": [
+      {
+        "id": 1,
+        "slack": 26
+      },
+      {
+        "id": 9,
+        "slack": 1
+      }
+    ]
+  },
+  {
+    "time": 83,
+    "selected": 1,
+    "fifo_choice": 1,
+    "competitors": [
+      9
+    ],
+    "pending": [
+      {
+        "id": 1,
+        "slack": 25
+      },
+      {
+        "id": 9,
+        "slack": 0
+      }
+    ]
+  },
+  {
+    "time": 84,
+    "selected": 1,
+    "fifo_choice": 1,
+    "competitors": [
+      24
+    ],
+    "pending": [
+      {
+        "id": 1,
+        "slack": 24
+      },
+      {
+        "id": 24,
+        "slack": 17
+      }
+    ]
+  },
+  {
+    "time": 85,
+    "selected": 1,
+    "fifo_choice": 1,
+    "competitors": [
+      24
+    ],
+    "pending": [
+      {
+        "id": 1,
+        "slack": 23
+      },
+      {
+        "id": 24,
+        "slack": 16
+      }
+    ]
+  },
+  {
+    "time": 86,
+    "selected": 1,
+    "fifo_choice": 1,
+    "competitors": [
+      24
+    ],
+    "pending": [
+      {
+        "id": 1,
+        "slack": 22
+      },
+      {
+        "id": 24,
+        "slack": 15
+      }
+    ]
+  },
+  {
+    "time": 87,
+    "selected": 1,
+    "fifo_choice": 1,
+    "competitors": [
+      24
+    ],
+    "pending": [
+      {
+        "id": 1,
+        "slack": 21
+      },
+      {
+        "id": 24,
+        "slack": 14
+      }
+    ]
+  },
+  {
+    "time": 88,
+    "selected": 1,
+    "fifo_choice": 1,
+    "competitors": [
+      24
+    ],
+    "pending": [
+      {
+        "id": 1,
+        "slack": 20
+      },
+      {
+        "id": 24,
+        "slack": 13
+      }
+    ]
+  },
+  {
+    "time": 89,
+    "selected": 1,
+    "fifo_choice": 1,
+    "competitors": [
+      24
+    ],
+    "pending": [
+      {
+        "id": 1,
+        "slack": 19
+      },
+      {
+        "id": 24,
+        "slack": 12
+      }
+    ]
+  },
+  {
+    "time": 90,
+    "selected": 1,
+    "fifo_choice": 1,
+    "competitors": [
+      15,
+      24
+    ],
+    "pending": [
+      {
+        "id": 1,
+        "slack": 18
+      },
+      {
+        "id": 24,
+        "slack": 11
+      },
+      {
+        "id": 15,
+        "slack": 31
+      }
+    ]
+  },
+  {
+    "time": 90,
+    "selected": 24,
+    "fifo_choice": 24,
+    "competitors": [
+      15
+    ],
+    "pending": [
+      {
+        "id": 24,
+        "slack": 11
+      },
+      {
+        "id": 15,
+        "slack": 31
+      }
+    ]
+  },
+  {
+    "time": 91,
+    "selected": 1,
+    "fifo_choice": 1,
+    "competitors": [
+      24
+    ],
+    "pending": [
+      {
+        "id": 1,
+        "slack": 17
+      },
+      {
+        "id": 24,
+        "slack": 10
+      }
+    ]
+  },
+  {
+    "time": 92,
+    "selected": 1,
+    "fifo_choice": 1,
+    "competitors": [
+      24
+    ],
+    "pending": [
+      {
+        "id": 1,
+        "slack": 16
+      },
+      {
+        "id": 24,
+        "slack": 9
+      }
+    ]
+  },
+  {
+    "time": 93,
+    "selected": 1,
+    "fifo_choice": 1,
+    "competitors": [
+      6,
+      24
+    ],
+    "pending": [
+      {
+        "id": 1,
+        "slack": 15
+      },
+      {
+        "id": 24,
+        "slack": 8
+      },
+      {
+        "id": 6,
+        "slack": 5
+      }
+    ]
+  },
+  {
+    "time": 93,
+    "selected": 24,
+    "fifo_choice": 24,
+    "competitors": [
+      6
+    ],
+    "pending": [
+      {
+        "id": 24,
+        "slack": 8
+      },
+      {
+        "id": 6,
+        "slack": 5
+      }
+    ]
+  },
+  {
+    "time": 94,
+    "selected": 1,
+    "fifo_choice": 1,
+    "competitors": [
+      24
+    ],
+    "pending": [
+      {
+        "id": 1,
+        "slack": 14
+      },
+      {
+        "id": 24,
+        "slack": 7
+      }
+    ]
+  },
+  {
+    "time": 95,
+    "selected": 1,
+    "fifo_choice": 1,
+    "competitors": [
+      24
+    ],
+    "pending": [
+      {
+        "id": 1,
+        "slack": 13
+      },
+      {
+        "id": 24,
+        "slack": 6
+      }
+    ]
+  },
+  {
+    "time": 96,
+    "selected": 1,
+    "fifo_choice": 1,
+    "competitors": [
+      3,
+      24
+    ],
+    "pending": [
+      {
+        "id": 1,
+        "slack": 12
+      },
+      {
+        "id": 24,
+        "slack": 5
+      },
+      {
+        "id": 3,
+        "slack": 6
+      }
+    ]
+  },
+  {
+    "time": 96,
+    "selected": 24,
+    "fifo_choice": 24,
+    "competitors": [
+      3
+    ],
+    "pending": [
+      {
+        "id": 24,
+        "slack": 5
+      },
+      {
+        "id": 3,
+        "slack": 6
+      }
+    ]
+  },
+  {
+    "time": 97,
+    "selected": 1,
+    "fifo_choice": 1,
+    "competitors": [
+      24
+    ],
+    "pending": [
+      {
+        "id": 1,
+        "slack": 11
+      },
+      {
+        "id": 24,
+        "slack": 4
+      }
+    ]
+  },
+  {
+    "time": 98,
+    "selected": 1,
+    "fifo_choice": 1,
+    "competitors": [
+      24
+    ],
+    "pending": [
+      {
+        "id": 1,
+        "slack": 10
+      },
+      {
+        "id": 24,
+        "slack": 3
+      }
+    ]
+  },
+  {
+    "time": 99,
+    "selected": 1,
+    "fifo_choice": 1,
+    "competitors": [
+      24
+    ],
+    "pending": [
+      {
+        "id": 1,
+        "slack": 9
+      },
+      {
+        "id": 24,
+        "slack": 2
+      }
+    ]
+  },
+  {
+    "time": 100,
+    "selected": 1,
+    "fifo_choice": 1,
+    "competitors": [
+      24
+    ],
+    "pending": [
+      {
+        "id": 1,
+        "slack": 8
+      },
+      {
+        "id": 24,
+        "slack": 1
+      }
+    ]
+  },
+  {
+    "time": 101,
+    "selected": 1,
+    "fifo_choice": 1,
+    "competitors": [
+      24
+    ],
+    "pending": [
+      {
+        "id": 1,
+        "slack": 7
+      },
+      {
+        "id": 24,
+        "slack": 0
+      }
+    ]
+  }
+]

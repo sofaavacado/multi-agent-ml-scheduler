@@ -1,0 +1,17 @@
+﻿scenario,delay,mode,policy,completed,total,completion_rate,avg_wait,makespan,messages,coordination_messages,coordination_bytes,coordination_cost,attempts,urgent_total,urgent_completed,urgent_rate,urgent_wait,flexible_total,flexible_completed,flexible_rate,flexible_wait,jain,overlaps,duplicate_starts,late_finishes,contention_decisions,changed_choices
+control,0,central,fifo,1,2,0.5,0,10,8,6,598,6.583984375,2,1,0,0.0,,1,1,1.0,0,0.5,0,0,0,1,0
+control,0,central,slack,2,2,1.0,5,20,12,8,816,8.796875,2,1,1,1.0,0,1,1,1.0,10,1.0,0,0,0,1,1
+control,0,cnp,fifo,1,2,0.5,0,10,8,6,626,6.611328125,2,1,0,0.0,,1,1,1.0,0,0.5,0,0,0,1,0
+control,0,cnp,slack,2,2,1.0,5,20,12,8,857,8.8369140625,2,1,1,1.0,0,1,1,1.0,10,1.0,0,0,0,1,1
+control,1,central,fifo,1,2,0.5,4,14,6,4,404,4.39453125,1,1,0,0.0,,1,1,1.0,4,0.5,0,0,0,1,0
+control,1,central,slack,1,2,0.5,4,14,6,4,404,4.39453125,1,1,0,0.0,,1,1,1.0,4,0.5,0,0,0,1,0
+control,1,cnp,fifo,1,2,0.5,4,14,6,4,427,4.4169921875,1,1,0,0.0,,1,1,1.0,4,0.5,0,0,0,1,0
+control,1,cnp,slack,1,2,0.5,4,14,6,4,427,4.4169921875,1,1,0,0.0,,1,1,1.0,4,0.5,0,0,0,1,0
+control_delay,0,central,fifo,1,2,0.5,0,10,16,14,1374,15.341796875,6,1,0,0.0,,1,1,1.0,0,0.5,0,0,0,1,0
+control_delay,0,central,slack,2,2,1.0,5,20,12,8,816,8.796875,2,1,1,1.0,0,1,1,1.0,10,1.0,0,0,0,1,1
+control_delay,0,cnp,fifo,1,2,0.5,0,10,16,14,1422,15.388671875,6,1,0,0.0,,1,1,1.0,0,0.5,0,0,0,1,0
+control_delay,0,cnp,slack,2,2,1.0,5,20,12,8,857,8.8369140625,2,1,1,1.0,0,1,1,1.0,10,1.0,0,0,0,1,1
+control_delay,1,central,fifo,1,2,0.5,4,14,8,6,598,6.583984375,2,1,0,0.0,,1,1,1.0,4,0.5,0,0,0,1,0
+control_delay,1,central,slack,2,2,1.0,9,24,12,8,816,8.796875,2,1,1,1.0,4,1,1,1.0,14,1.0,0,0,0,1,1
+control_delay,1,cnp,fifo,1,2,0.5,4,14,8,6,626,6.611328125,2,1,0,0.0,,1,1,1.0,4,0.5,0,0,0,1,0
+control_delay,1,cnp,slack,2,2,1.0,9,24,12,8,857,8.8369140625,2,1,1,1.0,4,1,1,1.0,14,1.0,0,0,0,1,1

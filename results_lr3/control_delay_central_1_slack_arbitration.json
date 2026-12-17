@@ -1,0 +1,20 @@
+[
+  {
+    "time": 0,
+    "selected": 2,
+    "fifo_choice": 1,
+    "competitors": [
+      1
+    ],
+    "pending": [
+      {
+        "id": 2,
+        "slack": 0
+      },
+      {
+        "id": 1,
+        "slack": 10
+      }
+    ]
+  }
+]

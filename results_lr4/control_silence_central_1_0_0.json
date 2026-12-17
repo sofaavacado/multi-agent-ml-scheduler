@@ -1,0 +1,121 @@
+{
+  "events": [
+    {
+      "time": 1,
+      "event": "injection",
+      "scenario": "silence",
+      "sender": "U1",
+      "receiver": "D",
+      "kind": "STATE",
+      "job": 1,
+      "attempt": 1,
+      "payload": {
+        "available": true,
+        "calendar": []
+      }
+    }
+  ],
+  "messages": [
+    {
+      "seq": 0,
+      "sent": 0,
+      "delivered": 1,
+      "sender": "D",
+      "receiver": "U1",
+      "kind": "STATE_REQUEST",
+      "job": 1,
+      "attempt": 1,
+      "bytes": 83,
+      "payload": {}
+    },
+    {
+      "seq": 1,
+      "sent": 0,
+      "delivered": 1,
+      "sender": "D",
+      "receiver": "U2",
+      "kind": "STATE_REQUEST",
+      "job": 1,
+      "attempt": 1,
+      "bytes": 83,
+      "payload": {}
+    },
+    {
+      "seq": 2,
+      "sent": 1,
+      "delivered": null,
+      "sender": "U1",
+      "receiver": "D",
+      "kind": "STATE",
+      "job": 1,
+      "attempt": 1,
+      "bytes": 105,
+      "payload": {
+        "available": true,
+        "calendar": []
+      },
+      "outcome": "dropped"
+    },
+    {
+      "seq": 3,
+      "sent": 1,
+      "delivered": 2,
+      "sender": "U2",
+      "receiver": "D",
+      "kind": "STATE",
+      "job": 1,
+      "attempt": 1,
+      "bytes": 105,
+      "payload": {
+        "available": true,
+        "calendar": []
+      }
+    }
+  ],
+  "records": {
+    "1": {
+      "status": "collecting",
+      "node": null,
+      "start": null,
+      "end": null
+    },
+    "2": {
+      "status": "expired",
+      "node": null,
+      "start": null,
+      "end": null
+    }
+  },
+  "physical": [],
+  "jobs": [
+    {
+      "id": 1,
+      "r": 0,
+      "m": 8,
+      "p": 5,
+      "d": 45
+    },
+    {
+      "id": 2,
+      "r": 25,
+      "m": 8,
+      "p": 4,
+      "d": 50
+    }
+  ],
+  "nodes": [
+    {
+      "id": 1,
+      "memory": 8,
+      "available": true,
+      "occupied": []
+    },
+    {
+      "id": 2,
+      "memory": 8,
+      "available": true,
+      "occupied": []
+    }
+  ],
+  "horizon": 78
+}

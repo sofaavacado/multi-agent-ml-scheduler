@@ -1,0 +1,4059 @@
+{
+  "events": [
+    {
+      "time": 7,
+      "event": "local_book",
+      "node": "U1",
+      "job": 10,
+      "attempt": 1,
+      "start": 8,
+      "end": 19
+    },
+    {
+      "time": 8,
+      "event": "injection",
+      "scenario": "start_failure",
+      "node": "U1",
+      "job": 10,
+      "attempt": 1,
+      "start": 8,
+      "end": 19
+    },
+    {
+      "time": 11,
+      "event": "local_book",
+      "node": "U1",
+      "job": 13,
+      "attempt": 1,
+      "start": 12,
+      "end": 17
+    },
+    {
+      "time": 12,
+      "event": "local_start",
+      "node": "U1",
+      "job": 13,
+      "attempt": 1
+    },
+    {
+      "time": 17,
+      "event": "local_finish",
+      "node": "U1",
+      "job": 13,
+      "attempt": 1
+    },
+    {
+      "time": 21,
+      "event": "finish_timeout",
+      "job": 10,
+      "attempt": 1
+    },
+    {
+      "time": 21,
+      "event": "status_query",
+      "job": 10,
+      "attempt": 1,
+      "node": "U1"
+    },
+    {
+      "time": 22,
+      "event": "local_status",
+      "node": "U1",
+      "job": 10,
+      "attempt": 1,
+      "status": "failed"
+    },
+    {
+      "time": 23,
+      "event": "status_verified",
+      "job": 10,
+      "attempt": 1,
+      "status": "failed"
+    },
+    {
+      "time": 23,
+      "event": "verified_retry",
+      "job": 10,
+      "attempt": 1
+    },
+    {
+      "time": 23,
+      "event": "retry_enqueued",
+      "job": 10,
+      "attempt": 1,
+      "verified": true
+    },
+    {
+      "time": 26,
+      "event": "local_book",
+      "node": "U1",
+      "job": 14,
+      "attempt": 1,
+      "start": 27,
+      "end": 32
+    },
+    {
+      "time": 27,
+      "event": "local_start",
+      "node": "U1",
+      "job": 14,
+      "attempt": 1
+    },
+    {
+      "time": 30,
+      "event": "local_book",
+      "node": "U2",
+      "job": 10,
+      "attempt": 2,
+      "start": 31,
+      "end": 42
+    },
+    {
+      "time": 31,
+      "event": "local_start",
+      "node": "U2",
+      "job": 10,
+      "attempt": 2
+    },
+    {
+      "time": 32,
+      "event": "local_finish",
+      "node": "U1",
+      "job": 14,
+      "attempt": 1
+    },
+    {
+      "time": 34,
+      "event": "local_book",
+      "node": "U1",
+      "job": 19,
+      "attempt": 1,
+      "start": 35,
+      "end": 47
+    },
+    {
+      "time": 35,
+      "event": "local_start",
+      "node": "U1",
+      "job": 19,
+      "attempt": 1
+    },
+    {
+      "time": 41,
+      "event": "local_book",
+      "node": "U3",
+      "job": 5,
+      "attempt": 1,
+      "start": 42,
+      "end": 49
+    },
+    {
+      "time": 42,
+      "event": "local_finish",
+      "node": "U2",
+      "job": 10,
+      "attempt": 2
+    },
+    {
+      "time": 42,
+      "event": "local_start",
+      "node": "U3",
+      "job": 5,
+      "attempt": 1
+    },
+    {
+      "time": 45,
+      "event": "local_book",
+      "node": "U3",
+      "job": 8,
+      "attempt": 1,
+      "start": 49,
+      "end": 59
+    },
+    {
+      "time": 47,
+      "event": "local_finish",
+      "node": "U1",
+      "job": 19,
+      "attempt": 1
+    },
+    {
+      "time": 49,
+      "event": "local_finish",
+      "node": "U3",
+      "job": 5,
+      "attempt": 1
+    },
+    {
+      "time": 49,
+      "event": "local_book",
+      "node": "U3",
+      "job": 18,
+      "attempt": 1,
+      "start": 59,
+      "end": 65
+    },
+    {
+      "time": 49,
+      "event": "local_start",
+      "node": "U3",
+      "job": 8,
+      "attempt": 1
+    },
+    {
+      "time": 53,
+      "event": "local_book",
+      "node": "U2",
+      "job": 21,
+      "attempt": 1,
+      "start": 54,
+      "end": 57
+    },
+    {
+      "time": 54,
+      "event": "local_start",
+      "node": "U2",
+      "job": 21,
+      "attempt": 1
+    },
+    {
+      "time": 57,
+      "event": "local_finish",
+      "node": "U2",
+      "job": 21,
+      "attempt": 1
+    },
+    {
+      "time": 58,
+      "event": "local_book",
+      "node": "U2",
+      "job": 20,
+      "attempt": 1,
+      "start": 59,
+      "end": 71
+    },
+    {
+      "time": 59,
+      "event": "local_finish",
+      "node": "U3",
+      "job": 8,
+      "attempt": 1
+    },
+    {
+      "time": 59,
+      "event": "local_start",
+      "node": "U2",
+      "job": 20,
+      "attempt": 1
+    },
+    {
+      "time": 59,
+      "event": "local_start",
+      "node": "U3",
+      "job": 18,
+      "attempt": 1
+    },
+    {
+      "time": 62,
+      "event": "local_book",
+      "node": "U1",
+      "job": 25,
+      "attempt": 1,
+      "start": 63,
+      "end": 75
+    },
+    {
+      "time": 63,
+      "event": "local_start",
+      "node": "U1",
+      "job": 25,
+      "attempt": 1
+    },
+    {
+      "time": 65,
+      "event": "local_finish",
+      "node": "U3",
+      "job": 18,
+      "attempt": 1
+    },
+    {
+      "time": 68,
+      "event": "local_book",
+      "node": "U3",
+      "job": 28,
+      "attempt": 1,
+      "start": 69,
+      "end": 76
+    },
+    {
+      "time": 69,
+      "event": "local_start",
+      "node": "U3",
+      "job": 28,
+      "attempt": 1
+    },
+    {
+      "time": 71,
+      "event": "local_finish",
+      "node": "U2",
+      "job": 20,
+      "attempt": 1
+    },
+    {
+      "time": 74,
+      "event": "local_book",
+      "node": "U2",
+      "job": 2,
+      "attempt": 1,
+      "start": 75,
+      "end": 85
+    },
+    {
+      "time": 75,
+      "event": "local_finish",
+      "node": "U1",
+      "job": 25,
+      "attempt": 1
+    },
+    {
+      "time": 75,
+      "event": "local_start",
+      "node": "U2",
+      "job": 2,
+      "attempt": 1
+    },
+    {
+      "time": 76,
+      "event": "local_finish",
+      "node": "U3",
+      "job": 28,
+      "attempt": 1
+    },
+    {
+      "time": 78,
+      "event": "local_book",
+      "node": "U3",
+      "job": 27,
+      "attempt": 1,
+      "start": 79,
+      "end": 83
+    },
+    {
+      "time": 79,
+      "event": "local_start",
+      "node": "U3",
+      "job": 27,
+      "attempt": 1
+    },
+    {
+      "time": 82,
+      "event": "local_book",
+      "node": "U3",
+      "job": 9,
+      "attempt": 1,
+      "start": 83,
+      "end": 91
+    },
+    {
+      "time": 83,
+      "event": "local_finish",
+      "node": "U3",
+      "job": 27,
+      "attempt": 1
+    },
+    {
+      "time": 83,
+      "event": "local_start",
+      "node": "U3",
+      "job": 9,
+      "attempt": 1
+    },
+    {
+      "time": 85,
+      "event": "local_finish",
+      "node": "U2",
+      "job": 2,
+      "attempt": 1
+    },
+    {
+      "time": 86,
+      "event": "local_book",
+      "node": "U2",
+      "job": 26,
+      "attempt": 1,
+      "start": 87,
+      "end": 98
+    },
+    {
+      "time": 87,
+      "event": "local_start",
+      "node": "U2",
+      "job": 26,
+      "attempt": 1
+    },
+    {
+      "time": 90,
+      "event": "local_book",
+      "node": "U3",
+      "job": 29,
+      "attempt": 1,
+      "start": 91,
+      "end": 103
+    },
+    {
+      "time": 91,
+      "event": "local_finish",
+      "node": "U3",
+      "job": 9,
+      "attempt": 1
+    },
+    {
+      "time": 91,
+      "event": "local_start",
+      "node": "U3",
+      "job": 29,
+      "attempt": 1
+    },
+    {
+      "time": 96,
+      "event": "local_book",
+      "node": "U2",
+      "job": 6,
+      "attempt": 1,
+      "start": 98,
+      "end": 102
+    },
+    {
+      "time": 98,
+      "event": "local_finish",
+      "node": "U2",
+      "job": 26,
+      "attempt": 1
+    },
+    {
+      "time": 98,
+      "event": "local_start",
+      "node": "U2",
+      "job": 6,
+      "attempt": 1
+    },
+    {
+      "time": 102,
+      "event": "local_finish",
+      "node": "U2",
+      "job": 6,
+      "attempt": 1
+    },
+    {
+      "time": 102,
+      "event": "local_book",
+      "node": "U2",
+      "job": 7,
+      "attempt": 1,
+      "start": 103,
+      "end": 113
+    },
+    {
+      "time": 103,
+      "event": "local_finish",
+      "node": "U3",
+      "job": 29,
+      "attempt": 1
+    },
+    {
+      "time": 103,
+      "event": "local_start",
+      "node": "U2",
+      "job": 7,
+      "attempt": 1
+    },
+    {
+      "time": 106,
+      "event": "local_book",
+      "node": "U3",
+      "job": 1,
+      "attempt": 1,
+      "start": 107,
+      "end": 114
+    },
+    {
+      "time": 107,
+      "event": "local_start",
+      "node": "U3",
+      "job": 1,
+      "attempt": 1
+    },
+    {
+      "time": 110,
+      "event": "local_book",
+      "node": "U3",
+      "job": 15,
+      "attempt": 1,
+      "start": 114,
+      "end": 121
+    },
+    {
+      "time": 113,
+      "event": "local_finish",
+      "node": "U2",
+      "job": 7,
+      "attempt": 1
+    },
+    {
+      "time": 114,
+      "event": "local_finish",
+      "node": "U3",
+      "job": 1,
+      "attempt": 1
+    },
+    {
+      "time": 114,
+      "event": "local_start",
+      "node": "U3",
+      "job": 15,
+      "attempt": 1
+    },
+    {
+      "time": 121,
+      "event": "local_finish",
+      "node": "U3",
+      "job": 15,
+      "attempt": 1
+    }
+  ],
+  "messages": [
+    {
+      "seq": 0,
+      "sent": 4,
+      "delivered": 5,
+      "sender": "D",
+      "receiver": "U1",
+      "kind": "STATE_REQUEST",
+      "job": 10,
+      "attempt": 1,
+      "bytes": 84,
+      "payload": {}
+    },
+    {
+      "seq": 1,
+      "sent": 4,
+      "delivered": 5,
+      "sender": "D",
+      "receiver": "U2",
+      "kind": "STATE_REQUEST",
+      "job": 10,
+      "attempt": 1,
+      "bytes": 84,
+      "payload": {}
+    },
+    {
+      "seq": 2,
+      "sent": 4,
+      "delivered": 5,
+      "sender": "D",
+      "receiver": "U3",
+      "kind": "STATE_REQUEST",
+      "job": 10,
+      "attempt": 1,
+      "bytes": 84,
+      "payload": {}
+    },
+    {
+      "seq": 3,
+      "sent": 5,
+      "delivered": 6,
+      "sender": "U1",
+      "receiver": "D",
+      "kind": "STATE",
+      "job": 10,
+      "attempt": 1,
+      "bytes": 106,
+      "payload": {
+        "available": true,
+        "calendar": []
+      }
+    },
+    {
+      "seq": 4,
+      "sent": 5,
+      "delivered": 6,
+      "sender": "U2",
+      "receiver": "D",
+      "kind": "STATE",
+      "job": 10,
+      "attempt": 1,
+      "bytes": 106,
+      "payload": {
+        "available": true,
+        "calendar": []
+      }
+    },
+    {
+      "seq": 5,
+      "sent": 5,
+      "delivered": 6,
+      "sender": "U3",
+      "receiver": "D",
+      "kind": "STATE",
+      "job": 10,
+      "attempt": 1,
+      "bytes": 106,
+      "payload": {
+        "available": true,
+        "calendar": []
+      }
+    },
+    {
+      "seq": 6,
+      "sent": 6,
+      "delivered": 7,
+      "sender": "D",
+      "receiver": "U1",
+      "kind": "BOOK",
+      "job": 10,
+      "attempt": 1,
+      "bytes": 127,
+      "payload": {
+        "id": 10,
+        "r": 4,
+        "m": 8,
+        "p": 11,
+        "d": 42,
+        "start": 8,
+        "end": 19
+      }
+    },
+    {
+      "seq": 7,
+      "sent": 7,
+      "delivered": 8,
+      "sender": "U1",
+      "receiver": "D",
+      "kind": "ACK",
+      "job": 10,
+      "attempt": 1,
+      "bytes": 92,
+      "payload": {
+        "start": 8,
+        "end": 19
+      }
+    },
+    {
+      "seq": 8,
+      "sent": 8,
+      "delivered": 9,
+      "sender": "D",
+      "receiver": "U1",
+      "kind": "STATE_REQUEST",
+      "job": 13,
+      "attempt": 1,
+      "bytes": 84,
+      "payload": {}
+    },
+    {
+      "seq": 9,
+      "sent": 8,
+      "delivered": 9,
+      "sender": "D",
+      "receiver": "U2",
+      "kind": "STATE_REQUEST",
+      "job": 13,
+      "attempt": 1,
+      "bytes": 84,
+      "payload": {}
+    },
+    {
+      "seq": 10,
+      "sent": 8,
+      "delivered": 9,
+      "sender": "D",
+      "receiver": "U3",
+      "kind": "STATE_REQUEST",
+      "job": 13,
+      "attempt": 1,
+      "bytes": 84,
+      "payload": {}
+    },
+    {
+      "seq": 11,
+      "sent": 9,
+      "delivered": 10,
+      "sender": "U1",
+      "receiver": "D",
+      "kind": "STATE",
+      "job": 13,
+      "attempt": 1,
+      "bytes": 106,
+      "payload": {
+        "available": true,
+        "calendar": []
+      }
+    },
+    {
+      "seq": 12,
+      "sent": 9,
+      "delivered": 10,
+      "sender": "U2",
+      "receiver": "D",
+      "kind": "STATE",
+      "job": 13,
+      "attempt": 1,
+      "bytes": 106,
+      "payload": {
+        "available": true,
+        "calendar": []
+      }
+    },
+    {
+      "seq": 13,
+      "sent": 9,
+      "delivered": 10,
+      "sender": "U3",
+      "receiver": "D",
+      "kind": "STATE",
+      "job": 13,
+      "attempt": 1,
+      "bytes": 106,
+      "payload": {
+        "available": true,
+        "calendar": []
+      }
+    },
+    {
+      "seq": 14,
+      "sent": 10,
+      "delivered": 11,
+      "sender": "D",
+      "receiver": "U1",
+      "kind": "BOOK",
+      "job": 13,
+      "attempt": 1,
+      "bytes": 127,
+      "payload": {
+        "id": 13,
+        "r": 8,
+        "m": 8,
+        "p": 5,
+        "d": 32,
+        "start": 12,
+        "end": 17
+      }
+    },
+    {
+      "seq": 15,
+      "sent": 11,
+      "delivered": 12,
+      "sender": "U1",
+      "receiver": "D",
+      "kind": "ACK",
+      "job": 13,
+      "attempt": 1,
+      "bytes": 93,
+      "payload": {
+        "start": 12,
+        "end": 17
+      }
+    },
+    {
+      "seq": 16,
+      "sent": 12,
+      "delivered": 13,
+      "sender": "D",
+      "receiver": "U3",
+      "kind": "STATE_REQUEST",
+      "job": 17,
+      "attempt": 1,
+      "bytes": 84,
+      "payload": {}
+    },
+    {
+      "seq": 17,
+      "sent": 12,
+      "delivered": 13,
+      "sender": "U1",
+      "receiver": "D",
+      "kind": "START",
+      "job": 13,
+      "attempt": 1,
+      "bytes": 85,
+      "payload": {
+        "time": 12
+      }
+    },
+    {
+      "seq": 18,
+      "sent": 13,
+      "delivered": 14,
+      "sender": "U3",
+      "receiver": "D",
+      "kind": "STATE",
+      "job": 17,
+      "attempt": 1,
+      "bytes": 106,
+      "payload": {
+        "available": true,
+        "calendar": []
+      }
+    },
+    {
+      "seq": 19,
+      "sent": 15,
+      "delivered": 16,
+      "sender": "D",
+      "receiver": "U3",
+      "kind": "STATE_REQUEST",
+      "job": 17,
+      "attempt": 2,
+      "bytes": 84,
+      "payload": {}
+    },
+    {
+      "seq": 20,
+      "sent": 16,
+      "delivered": 17,
+      "sender": "U3",
+      "receiver": "D",
+      "kind": "STATE",
+      "job": 17,
+      "attempt": 2,
+      "bytes": 106,
+      "payload": {
+        "available": true,
+        "calendar": []
+      }
+    },
+    {
+      "seq": 21,
+      "sent": 17,
+      "delivered": 18,
+      "sender": "U1",
+      "receiver": "D",
+      "kind": "FINISH",
+      "job": 13,
+      "attempt": 1,
+      "bytes": 86,
+      "payload": {
+        "time": 17
+      }
+    },
+    {
+      "seq": 22,
+      "sent": 21,
+      "delivered": 22,
+      "sender": "D",
+      "receiver": "U1",
+      "kind": "STATUS_REQUEST",
+      "job": 10,
+      "attempt": 1,
+      "bytes": 85,
+      "payload": {}
+    },
+    {
+      "seq": 23,
+      "sent": 22,
+      "delivered": 23,
+      "sender": "U1",
+      "receiver": "D",
+      "kind": "STATUS_REPLY",
+      "job": 10,
+      "attempt": 1,
+      "bytes": 133,
+      "payload": {
+        "status": "failed",
+        "observed": 22,
+        "start": 8,
+        "end": 19
+      }
+    },
+    {
+      "seq": 24,
+      "sent": 23,
+      "delivered": 24,
+      "sender": "D",
+      "receiver": "U1",
+      "kind": "STATE_REQUEST",
+      "job": 14,
+      "attempt": 1,
+      "bytes": 84,
+      "payload": {}
+    },
+    {
+      "seq": 25,
+      "sent": 23,
+      "delivered": 24,
+      "sender": "D",
+      "receiver": "U2",
+      "kind": "STATE_REQUEST",
+      "job": 14,
+      "attempt": 1,
+      "bytes": 84,
+      "payload": {}
+    },
+    {
+      "seq": 26,
+      "sent": 23,
+      "delivered": 24,
+      "sender": "D",
+      "receiver": "U3",
+      "kind": "STATE_REQUEST",
+      "job": 14,
+      "attempt": 1,
+      "bytes": 84,
+      "payload": {}
+    },
+    {
+      "seq": 27,
+      "sent": 24,
+      "delivered": 25,
+      "sender": "U1",
+      "receiver": "D",
+      "kind": "STATE",
+      "job": 14,
+      "attempt": 1,
+      "bytes": 106,
+      "payload": {
+        "available": true,
+        "calendar": []
+      }
+    },
+    {
+      "seq": 28,
+      "sent": 24,
+      "delivered": 25,
+      "sender": "U2",
+      "receiver": "D",
+      "kind": "STATE",
+      "job": 14,
+      "attempt": 1,
+      "bytes": 106,
+      "payload": {
+        "available": true,
+        "calendar": []
+      }
+    },
+    {
+      "seq": 29,
+      "sent": 24,
+      "delivered": 25,
+      "sender": "U3",
+      "receiver": "D",
+      "kind": "STATE",
+      "job": 14,
+      "attempt": 1,
+      "bytes": 106,
+      "payload": {
+        "available": true,
+        "calendar": []
+      }
+    },
+    {
+      "seq": 30,
+      "sent": 25,
+      "delivered": 26,
+      "sender": "D",
+      "receiver": "U1",
+      "kind": "BOOK",
+      "job": 14,
+      "attempt": 1,
+      "bytes": 128,
+      "payload": {
+        "id": 14,
+        "r": 23,
+        "m": 8,
+        "p": 5,
+        "d": 44,
+        "start": 27,
+        "end": 32
+      }
+    },
+    {
+      "seq": 31,
+      "sent": 26,
+      "delivered": 27,
+      "sender": "U1",
+      "receiver": "D",
+      "kind": "ACK",
+      "job": 14,
+      "attempt": 1,
+      "bytes": 93,
+      "payload": {
+        "start": 27,
+        "end": 32
+      }
+    },
+    {
+      "seq": 32,
+      "sent": 27,
+      "delivered": 28,
+      "sender": "D",
+      "receiver": "U1",
+      "kind": "STATE_REQUEST",
+      "job": 10,
+      "attempt": 2,
+      "bytes": 84,
+      "payload": {}
+    },
+    {
+      "seq": 33,
+      "sent": 27,
+      "delivered": 28,
+      "sender": "D",
+      "receiver": "U2",
+      "kind": "STATE_REQUEST",
+      "job": 10,
+      "attempt": 2,
+      "bytes": 84,
+      "payload": {}
+    },
+    {
+      "seq": 34,
+      "sent": 27,
+      "delivered": 28,
+      "sender": "D",
+      "receiver": "U3",
+      "kind": "STATE_REQUEST",
+      "job": 10,
+      "attempt": 2,
+      "bytes": 84,
+      "payload": {}
+    },
+    {
+      "seq": 35,
+      "sent": 27,
+      "delivered": 28,
+      "sender": "U1",
+      "receiver": "D",
+      "kind": "START",
+      "job": 14,
+      "attempt": 1,
+      "bytes": 85,
+      "payload": {
+        "time": 27
+      }
+    },
+    {
+      "seq": 36,
+      "sent": 28,
+      "delivered": 29,
+      "sender": "U1",
+      "receiver": "D",
+      "kind": "STATE",
+      "job": 10,
+      "attempt": 2,
+      "bytes": 113,
+      "payload": {
+        "available": true,
+        "calendar": [
+          [
+            27,
+            32
+          ]
+        ]
+      }
+    },
+    {
+      "seq": 37,
+      "sent": 28,
+      "delivered": 29,
+      "sender": "U2",
+      "receiver": "D",
+      "kind": "STATE",
+      "job": 10,
+      "attempt": 2,
+      "bytes": 106,
+      "payload": {
+        "available": true,
+        "calendar": []
+      }
+    },
+    {
+      "seq": 38,
+      "sent": 28,
+      "delivered": 29,
+      "sender": "U3",
+      "receiver": "D",
+      "kind": "STATE",
+      "job": 10,
+      "attempt": 2,
+      "bytes": 106,
+      "payload": {
+        "available": true,
+        "calendar": []
+      }
+    },
+    {
+      "seq": 39,
+      "sent": 29,
+      "delivered": 30,
+      "sender": "D",
+      "receiver": "U2",
+      "kind": "BOOK",
+      "job": 10,
+      "attempt": 2,
+      "bytes": 128,
+      "payload": {
+        "id": 10,
+        "r": 4,
+        "m": 8,
+        "p": 11,
+        "d": 42,
+        "start": 31,
+        "end": 42
+      }
+    },
+    {
+      "seq": 40,
+      "sent": 30,
+      "delivered": 31,
+      "sender": "U2",
+      "receiver": "D",
+      "kind": "ACK",
+      "job": 10,
+      "attempt": 2,
+      "bytes": 93,
+      "payload": {
+        "start": 31,
+        "end": 42
+      }
+    },
+    {
+      "seq": 41,
+      "sent": 31,
+      "delivered": 32,
+      "sender": "D",
+      "receiver": "U1",
+      "kind": "STATE_REQUEST",
+      "job": 19,
+      "attempt": 1,
+      "bytes": 84,
+      "payload": {}
+    },
+    {
+      "seq": 42,
+      "sent": 31,
+      "delivered": 32,
+      "sender": "D",
+      "receiver": "U2",
+      "kind": "STATE_REQUEST",
+      "job": 19,
+      "attempt": 1,
+      "bytes": 84,
+      "payload": {}
+    },
+    {
+      "seq": 43,
+      "sent": 31,
+      "delivered": 32,
+      "sender": "D",
+      "receiver": "U3",
+      "kind": "STATE_REQUEST",
+      "job": 19,
+      "attempt": 1,
+      "bytes": 84,
+      "payload": {}
+    },
+    {
+      "seq": 44,
+      "sent": 31,
+      "delivered": 32,
+      "sender": "U2",
+      "receiver": "D",
+      "kind": "START",
+      "job": 10,
+      "attempt": 2,
+      "bytes": 85,
+      "payload": {
+        "time": 31
+      }
+    },
+    {
+      "seq": 45,
+      "sent": 32,
+      "delivered": 33,
+      "sender": "U1",
+      "receiver": "D",
+      "kind": "FINISH",
+      "job": 14,
+      "attempt": 1,
+      "bytes": 86,
+      "payload": {
+        "time": 32
+      }
+    },
+    {
+      "seq": 46,
+      "sent": 32,
+      "delivered": 33,
+      "sender": "U1",
+      "receiver": "D",
+      "kind": "STATE",
+      "job": 19,
+      "attempt": 1,
+      "bytes": 106,
+      "payload": {
+        "available": true,
+        "calendar": []
+      }
+    },
+    {
+      "seq": 47,
+      "sent": 32,
+      "delivered": 33,
+      "sender": "U2",
+      "receiver": "D",
+      "kind": "STATE",
+      "job": 19,
+      "attempt": 1,
+      "bytes": 113,
+      "payload": {
+        "available": true,
+        "calendar": [
+          [
+            31,
+            42
+          ]
+        ]
+      }
+    },
+    {
+      "seq": 48,
+      "sent": 32,
+      "delivered": 33,
+      "sender": "U3",
+      "receiver": "D",
+      "kind": "STATE",
+      "job": 19,
+      "attempt": 1,
+      "bytes": 106,
+      "payload": {
+        "available": true,
+        "calendar": []
+      }
+    },
+    {
+      "seq": 49,
+      "sent": 33,
+      "delivered": 34,
+      "sender": "D",
+      "receiver": "U1",
+      "kind": "BOOK",
+      "job": 19,
+      "attempt": 1,
+      "bytes": 129,
+      "payload": {
+        "id": 19,
+        "r": 30,
+        "m": 8,
+        "p": 12,
+        "d": 70,
+        "start": 35,
+        "end": 47
+      }
+    },
+    {
+      "seq": 50,
+      "sent": 34,
+      "delivered": 35,
+      "sender": "U1",
+      "receiver": "D",
+      "kind": "ACK",
+      "job": 19,
+      "attempt": 1,
+      "bytes": 93,
+      "payload": {
+        "start": 35,
+        "end": 47
+      }
+    },
+    {
+      "seq": 51,
+      "sent": 35,
+      "delivered": 36,
+      "sender": "D",
+      "receiver": "U1",
+      "kind": "STATE_REQUEST",
+      "job": 30,
+      "attempt": 1,
+      "bytes": 84,
+      "payload": {}
+    },
+    {
+      "seq": 52,
+      "sent": 35,
+      "delivered": 36,
+      "sender": "D",
+      "receiver": "U2",
+      "kind": "STATE_REQUEST",
+      "job": 30,
+      "attempt": 1,
+      "bytes": 84,
+      "payload": {}
+    },
+    {
+      "seq": 53,
+      "sent": 35,
+      "delivered": 36,
+      "sender": "D",
+      "receiver": "U3",
+      "kind": "STATE_REQUEST",
+      "job": 30,
+      "attempt": 1,
+      "bytes": 84,
+      "payload": {}
+    },
+    {
+      "seq": 54,
+      "sent": 35,
+      "delivered": 36,
+      "sender": "U1",
+      "receiver": "D",
+      "kind": "START",
+      "job": 19,
+      "attempt": 1,
+      "bytes": 85,
+      "payload": {
+        "time": 35
+      }
+    },
+    {
+      "seq": 55,
+      "sent": 36,
+      "delivered": 37,
+      "sender": "U1",
+      "receiver": "D",
+      "kind": "STATE",
+      "job": 30,
+      "attempt": 1,
+      "bytes": 113,
+      "payload": {
+        "available": true,
+        "calendar": [
+          [
+            35,
+            47
+          ]
+        ]
+      }
+    },
+    {
+      "seq": 56,
+      "sent": 36,
+      "delivered": 37,
+      "sender": "U2",
+      "receiver": "D",
+      "kind": "STATE",
+      "job": 30,
+      "attempt": 1,
+      "bytes": 113,
+      "payload": {
+        "available": true,
+        "calendar": [
+          [
+            31,
+            42
+          ]
+        ]
+      }
+    },
+    {
+      "seq": 57,
+      "sent": 36,
+      "delivered": 37,
+      "sender": "U3",
+      "receiver": "D",
+      "kind": "STATE",
+      "job": 30,
+      "attempt": 1,
+      "bytes": 106,
+      "payload": {
+        "available": true,
+        "calendar": []
+      }
+    },
+    {
+      "seq": 58,
+      "sent": 38,
+      "delivered": 39,
+      "sender": "D",
+      "receiver": "U3",
+      "kind": "STATE_REQUEST",
+      "job": 5,
+      "attempt": 1,
+      "bytes": 83,
+      "payload": {}
+    },
+    {
+      "seq": 59,
+      "sent": 39,
+      "delivered": 40,
+      "sender": "U3",
+      "receiver": "D",
+      "kind": "STATE",
+      "job": 5,
+      "attempt": 1,
+      "bytes": 105,
+      "payload": {
+        "available": true,
+        "calendar": []
+      }
+    },
+    {
+      "seq": 60,
+      "sent": 40,
+      "delivered": 41,
+      "sender": "D",
+      "receiver": "U3",
+      "kind": "BOOK",
+      "job": 5,
+      "attempt": 1,
+      "bytes": 127,
+      "payload": {
+        "id": 5,
+        "r": 38,
+        "m": 24,
+        "p": 7,
+        "d": 63,
+        "start": 42,
+        "end": 49
+      }
+    },
+    {
+      "seq": 61,
+      "sent": 41,
+      "delivered": 42,
+      "sender": "U3",
+      "receiver": "D",
+      "kind": "ACK",
+      "job": 5,
+      "attempt": 1,
+      "bytes": 92,
+      "payload": {
+        "start": 42,
+        "end": 49
+      }
+    },
+    {
+      "seq": 62,
+      "sent": 42,
+      "delivered": 43,
+      "sender": "U2",
+      "receiver": "D",
+      "kind": "FINISH",
+      "job": 10,
+      "attempt": 2,
+      "bytes": 86,
+      "payload": {
+        "time": 42
+      }
+    },
+    {
+      "seq": 63,
+      "sent": 42,
+      "delivered": 43,
+      "sender": "D",
+      "receiver": "U3",
+      "kind": "STATE_REQUEST",
+      "job": 8,
+      "attempt": 1,
+      "bytes": 83,
+      "payload": {}
+    },
+    {
+      "seq": 64,
+      "sent": 42,
+      "delivered": 43,
+      "sender": "U3",
+      "receiver": "D",
+      "kind": "START",
+      "job": 5,
+      "attempt": 1,
+      "bytes": 84,
+      "payload": {
+        "time": 42
+      }
+    },
+    {
+      "seq": 65,
+      "sent": 43,
+      "delivered": 44,
+      "sender": "U3",
+      "receiver": "D",
+      "kind": "STATE",
+      "job": 8,
+      "attempt": 1,
+      "bytes": 112,
+      "payload": {
+        "available": true,
+        "calendar": [
+          [
+            42,
+            49
+          ]
+        ]
+      }
+    },
+    {
+      "seq": 66,
+      "sent": 44,
+      "delivered": 45,
+      "sender": "D",
+      "receiver": "U3",
+      "kind": "BOOK",
+      "job": 8,
+      "attempt": 1,
+      "bytes": 128,
+      "payload": {
+        "id": 8,
+        "r": 40,
+        "m": 24,
+        "p": 10,
+        "d": 68,
+        "start": 49,
+        "end": 59
+      }
+    },
+    {
+      "seq": 67,
+      "sent": 45,
+      "delivered": 46,
+      "sender": "U3",
+      "receiver": "D",
+      "kind": "ACK",
+      "job": 8,
+      "attempt": 1,
+      "bytes": 92,
+      "payload": {
+        "start": 49,
+        "end": 59
+      }
+    },
+    {
+      "seq": 68,
+      "sent": 46,
+      "delivered": 47,
+      "sender": "D",
+      "receiver": "U3",
+      "kind": "STATE_REQUEST",
+      "job": 18,
+      "attempt": 1,
+      "bytes": 84,
+      "payload": {}
+    },
+    {
+      "seq": 69,
+      "sent": 47,
+      "delivered": 48,
+      "sender": "U1",
+      "receiver": "D",
+      "kind": "FINISH",
+      "job": 19,
+      "attempt": 1,
+      "bytes": 86,
+      "payload": {
+        "time": 47
+      }
+    },
+    {
+      "seq": 70,
+      "sent": 47,
+      "delivered": 48,
+      "sender": "U3",
+      "receiver": "D",
+      "kind": "STATE",
+      "job": 18,
+      "attempt": 1,
+      "bytes": 121,
+      "payload": {
+        "available": true,
+        "calendar": [
+          [
+            42,
+            49
+          ],
+          [
+            49,
+            59
+          ]
+        ]
+      }
+    },
+    {
+      "seq": 71,
+      "sent": 48,
+      "delivered": 49,
+      "sender": "D",
+      "receiver": "U3",
+      "kind": "BOOK",
+      "job": 18,
+      "attempt": 1,
+      "bytes": 129,
+      "payload": {
+        "id": 18,
+        "r": 40,
+        "m": 24,
+        "p": 6,
+        "d": 70,
+        "start": 59,
+        "end": 65
+      }
+    },
+    {
+      "seq": 72,
+      "sent": 49,
+      "delivered": 50,
+      "sender": "U3",
+      "receiver": "D",
+      "kind": "FINISH",
+      "job": 5,
+      "attempt": 1,
+      "bytes": 85,
+      "payload": {
+        "time": 49
+      }
+    },
+    {
+      "seq": 73,
+      "sent": 49,
+      "delivered": 50,
+      "sender": "U3",
+      "receiver": "D",
+      "kind": "ACK",
+      "job": 18,
+      "attempt": 1,
+      "bytes": 93,
+      "payload": {
+        "start": 59,
+        "end": 65
+      }
+    },
+    {
+      "seq": 74,
+      "sent": 49,
+      "delivered": 50,
+      "sender": "U3",
+      "receiver": "D",
+      "kind": "START",
+      "job": 8,
+      "attempt": 1,
+      "bytes": 84,
+      "payload": {
+        "time": 49
+      }
+    },
+    {
+      "seq": 75,
+      "sent": 50,
+      "delivered": 51,
+      "sender": "D",
+      "receiver": "U2",
+      "kind": "STATE_REQUEST",
+      "job": 21,
+      "attempt": 1,
+      "bytes": 84,
+      "payload": {}
+    },
+    {
+      "seq": 76,
+      "sent": 50,
+      "delivered": 51,
+      "sender": "D",
+      "receiver": "U3",
+      "kind": "STATE_REQUEST",
+      "job": 21,
+      "attempt": 1,
+      "bytes": 84,
+      "payload": {}
+    },
+    {
+      "seq": 77,
+      "sent": 51,
+      "delivered": 52,
+      "sender": "U2",
+      "receiver": "D",
+      "kind": "STATE",
+      "job": 21,
+      "attempt": 1,
+      "bytes": 106,
+      "payload": {
+        "available": true,
+        "calendar": []
+      }
+    },
+    {
+      "seq": 78,
+      "sent": 51,
+      "delivered": 52,
+      "sender": "U3",
+      "receiver": "D",
+      "kind": "STATE",
+      "job": 21,
+      "attempt": 1,
+      "bytes": 121,
+      "payload": {
+        "available": true,
+        "calendar": [
+          [
+            49,
+            59
+          ],
+          [
+            59,
+            65
+          ]
+        ]
+      }
+    },
+    {
+      "seq": 79,
+      "sent": 52,
+      "delivered": 53,
+      "sender": "D",
+      "receiver": "U2",
+      "kind": "BOOK",
+      "job": 21,
+      "attempt": 1,
+      "bytes": 129,
+      "payload": {
+        "id": 21,
+        "r": 49,
+        "m": 12,
+        "p": 3,
+        "d": 58,
+        "start": 54,
+        "end": 57
+      }
+    },
+    {
+      "seq": 80,
+      "sent": 53,
+      "delivered": 54,
+      "sender": "U2",
+      "receiver": "D",
+      "kind": "ACK",
+      "job": 21,
+      "attempt": 1,
+      "bytes": 93,
+      "payload": {
+        "start": 54,
+        "end": 57
+      }
+    },
+    {
+      "seq": 81,
+      "sent": 54,
+      "delivered": 55,
+      "sender": "U2",
+      "receiver": "D",
+      "kind": "START",
+      "job": 21,
+      "attempt": 1,
+      "bytes": 85,
+      "payload": {
+        "time": 54
+      }
+    },
+    {
+      "seq": 82,
+      "sent": 55,
+      "delivered": 56,
+      "sender": "D",
+      "receiver": "U2",
+      "kind": "STATE_REQUEST",
+      "job": 20,
+      "attempt": 1,
+      "bytes": 84,
+      "payload": {}
+    },
+    {
+      "seq": 83,
+      "sent": 55,
+      "delivered": 56,
+      "sender": "D",
+      "receiver": "U3",
+      "kind": "STATE_REQUEST",
+      "job": 20,
+      "attempt": 1,
+      "bytes": 84,
+      "payload": {}
+    },
+    {
+      "seq": 84,
+      "sent": 56,
+      "delivered": 57,
+      "sender": "U2",
+      "receiver": "D",
+      "kind": "STATE",
+      "job": 20,
+      "attempt": 1,
+      "bytes": 113,
+      "payload": {
+        "available": true,
+        "calendar": [
+          [
+            54,
+            57
+          ]
+        ]
+      }
+    },
+    {
+      "seq": 85,
+      "sent": 56,
+      "delivered": 57,
+      "sender": "U3",
+      "receiver": "D",
+      "kind": "STATE",
+      "job": 20,
+      "attempt": 1,
+      "bytes": 121,
+      "payload": {
+        "available": true,
+        "calendar": [
+          [
+            49,
+            59
+          ],
+          [
+            59,
+            65
+          ]
+        ]
+      }
+    },
+    {
+      "seq": 86,
+      "sent": 57,
+      "delivered": 58,
+      "sender": "U2",
+      "receiver": "D",
+      "kind": "FINISH",
+      "job": 21,
+      "attempt": 1,
+      "bytes": 86,
+      "payload": {
+        "time": 57
+      }
+    },
+    {
+      "seq": 87,
+      "sent": 57,
+      "delivered": 58,
+      "sender": "D",
+      "receiver": "U2",
+      "kind": "BOOK",
+      "job": 20,
+      "attempt": 1,
+      "bytes": 130,
+      "payload": {
+        "id": 20,
+        "r": 55,
+        "m": 12,
+        "p": 12,
+        "d": 72,
+        "start": 59,
+        "end": 71
+      }
+    },
+    {
+      "seq": 88,
+      "sent": 58,
+      "delivered": 59,
+      "sender": "U2",
+      "receiver": "D",
+      "kind": "ACK",
+      "job": 20,
+      "attempt": 1,
+      "bytes": 93,
+      "payload": {
+        "start": 59,
+        "end": 71
+      }
+    },
+    {
+      "seq": 89,
+      "sent": 59,
+      "delivered": 60,
+      "sender": "U3",
+      "receiver": "D",
+      "kind": "FINISH",
+      "job": 8,
+      "attempt": 1,
+      "bytes": 85,
+      "payload": {
+        "time": 59
+      }
+    },
+    {
+      "seq": 90,
+      "sent": 59,
+      "delivered": 60,
+      "sender": "D",
+      "receiver": "U1",
+      "kind": "STATE_REQUEST",
+      "job": 25,
+      "attempt": 1,
+      "bytes": 84,
+      "payload": {}
+    },
+    {
+      "seq": 91,
+      "sent": 59,
+      "delivered": 60,
+      "sender": "D",
+      "receiver": "U2",
+      "kind": "STATE_REQUEST",
+      "job": 25,
+      "attempt": 1,
+      "bytes": 84,
+      "payload": {}
+    },
+    {
+      "seq": 92,
+      "sent": 59,
+      "delivered": 60,
+      "sender": "D",
+      "receiver": "U3",
+      "kind": "STATE_REQUEST",
+      "job": 25,
+      "attempt": 1,
+      "bytes": 84,
+      "payload": {}
+    },
+    {
+      "seq": 93,
+      "sent": 59,
+      "delivered": 60,
+      "sender": "U2",
+      "receiver": "D",
+      "kind": "START",
+      "job": 20,
+      "attempt": 1,
+      "bytes": 85,
+      "payload": {
+        "time": 59
+      }
+    },
+    {
+      "seq": 94,
+      "sent": 59,
+      "delivered": 60,
+      "sender": "U3",
+      "receiver": "D",
+      "kind": "START",
+      "job": 18,
+      "attempt": 1,
+      "bytes": 85,
+      "payload": {
+        "time": 59
+      }
+    },
+    {
+      "seq": 95,
+      "sent": 60,
+      "delivered": 61,
+      "sender": "U1",
+      "receiver": "D",
+      "kind": "STATE",
+      "job": 25,
+      "attempt": 1,
+      "bytes": 106,
+      "payload": {
+        "available": true,
+        "calendar": []
+      }
+    },
+    {
+      "seq": 96,
+      "sent": 60,
+      "delivered": 61,
+      "sender": "U2",
+      "receiver": "D",
+      "kind": "STATE",
+      "job": 25,
+      "attempt": 1,
+      "bytes": 113,
+      "payload": {
+        "available": true,
+        "calendar": [
+          [
+            59,
+            71
+          ]
+        ]
+      }
+    },
+    {
+      "seq": 97,
+      "sent": 60,
+      "delivered": 61,
+      "sender": "U3",
+      "receiver": "D",
+      "kind": "STATE",
+      "job": 25,
+      "attempt": 1,
+      "bytes": 113,
+      "payload": {
+        "available": true,
+        "calendar": [
+          [
+            59,
+            65
+          ]
+        ]
+      }
+    },
+    {
+      "seq": 98,
+      "sent": 61,
+      "delivered": 62,
+      "sender": "D",
+      "receiver": "U1",
+      "kind": "BOOK",
+      "job": 25,
+      "attempt": 1,
+      "bytes": 129,
+      "payload": {
+        "id": 25,
+        "r": 56,
+        "m": 8,
+        "p": 12,
+        "d": 95,
+        "start": 63,
+        "end": 75
+      }
+    },
+    {
+      "seq": 99,
+      "sent": 62,
+      "delivered": 63,
+      "sender": "U1",
+      "receiver": "D",
+      "kind": "ACK",
+      "job": 25,
+      "attempt": 1,
+      "bytes": 93,
+      "payload": {
+        "start": 63,
+        "end": 75
+      }
+    },
+    {
+      "seq": 100,
+      "sent": 63,
+      "delivered": 64,
+      "sender": "D",
+      "receiver": "U3",
+      "kind": "STATE_REQUEST",
+      "job": 22,
+      "attempt": 1,
+      "bytes": 84,
+      "payload": {}
+    },
+    {
+      "seq": 101,
+      "sent": 63,
+      "delivered": 64,
+      "sender": "U1",
+      "receiver": "D",
+      "kind": "START",
+      "job": 25,
+      "attempt": 1,
+      "bytes": 85,
+      "payload": {
+        "time": 63
+      }
+    },
+    {
+      "seq": 102,
+      "sent": 64,
+      "delivered": 65,
+      "sender": "U3",
+      "receiver": "D",
+      "kind": "STATE",
+      "job": 22,
+      "attempt": 1,
+      "bytes": 113,
+      "payload": {
+        "available": true,
+        "calendar": [
+          [
+            59,
+            65
+          ]
+        ]
+      }
+    },
+    {
+      "seq": 103,
+      "sent": 65,
+      "delivered": 66,
+      "sender": "U3",
+      "receiver": "D",
+      "kind": "FINISH",
+      "job": 18,
+      "attempt": 1,
+      "bytes": 86,
+      "payload": {
+        "time": 65
+      }
+    },
+    {
+      "seq": 104,
+      "sent": 65,
+      "delivered": 66,
+      "sender": "D",
+      "receiver": "U1",
+      "kind": "STATE_REQUEST",
+      "job": 28,
+      "attempt": 1,
+      "bytes": 84,
+      "payload": {}
+    },
+    {
+      "seq": 105,
+      "sent": 65,
+      "delivered": 66,
+      "sender": "D",
+      "receiver": "U2",
+      "kind": "STATE_REQUEST",
+      "job": 28,
+      "attempt": 1,
+      "bytes": 84,
+      "payload": {}
+    },
+    {
+      "seq": 106,
+      "sent": 65,
+      "delivered": 66,
+      "sender": "D",
+      "receiver": "U3",
+      "kind": "STATE_REQUEST",
+      "job": 28,
+      "attempt": 1,
+      "bytes": 84,
+      "payload": {}
+    },
+    {
+      "seq": 107,
+      "sent": 66,
+      "delivered": 67,
+      "sender": "U1",
+      "receiver": "D",
+      "kind": "STATE",
+      "job": 28,
+      "attempt": 1,
+      "bytes": 113,
+      "payload": {
+        "available": true,
+        "calendar": [
+          [
+            63,
+            75
+          ]
+        ]
+      }
+    },
+    {
+      "seq": 108,
+      "sent": 66,
+      "delivered": 67,
+      "sender": "U2",
+      "receiver": "D",
+      "kind": "STATE",
+      "job": 28,
+      "attempt": 1,
+      "bytes": 113,
+      "payload": {
+        "available": true,
+        "calendar": [
+          [
+            59,
+            71
+          ]
+        ]
+      }
+    },
+    {
+      "seq": 109,
+      "sent": 66,
+      "delivered": 67,
+      "sender": "U3",
+      "receiver": "D",
+      "kind": "STATE",
+      "job": 28,
+      "attempt": 1,
+      "bytes": 106,
+      "payload": {
+        "available": true,
+        "calendar": []
+      }
+    },
+    {
+      "seq": 110,
+      "sent": 67,
+      "delivered": 68,
+      "sender": "D",
+      "receiver": "U3",
+      "kind": "BOOK",
+      "job": 28,
+      "attempt": 1,
+      "bytes": 128,
+      "payload": {
+        "id": 28,
+        "r": 64,
+        "m": 8,
+        "p": 7,
+        "d": 76,
+        "start": 69,
+        "end": 76
+      }
+    },
+    {
+      "seq": 111,
+      "sent": 68,
+      "delivered": 69,
+      "sender": "U3",
+      "receiver": "D",
+      "kind": "ACK",
+      "job": 28,
+      "attempt": 1,
+      "bytes": 93,
+      "payload": {
+        "start": 69,
+        "end": 76
+      }
+    },
+    {
+      "seq": 112,
+      "sent": 69,
+      "delivered": 70,
+      "sender": "D",
+      "receiver": "U3",
+      "kind": "STATE_REQUEST",
+      "job": 16,
+      "attempt": 1,
+      "bytes": 84,
+      "payload": {}
+    },
+    {
+      "seq": 113,
+      "sent": 69,
+      "delivered": 70,
+      "sender": "U3",
+      "receiver": "D",
+      "kind": "START",
+      "job": 28,
+      "attempt": 1,
+      "bytes": 85,
+      "payload": {
+        "time": 69
+      }
+    },
+    {
+      "seq": 114,
+      "sent": 70,
+      "delivered": 71,
+      "sender": "U3",
+      "receiver": "D",
+      "kind": "STATE",
+      "job": 16,
+      "attempt": 1,
+      "bytes": 113,
+      "payload": {
+        "available": true,
+        "calendar": [
+          [
+            69,
+            76
+          ]
+        ]
+      }
+    },
+    {
+      "seq": 115,
+      "sent": 71,
+      "delivered": 72,
+      "sender": "U2",
+      "receiver": "D",
+      "kind": "FINISH",
+      "job": 20,
+      "attempt": 1,
+      "bytes": 86,
+      "payload": {
+        "time": 71
+      }
+    },
+    {
+      "seq": 116,
+      "sent": 71,
+      "delivered": 72,
+      "sender": "D",
+      "receiver": "U2",
+      "kind": "STATE_REQUEST",
+      "job": 2,
+      "attempt": 1,
+      "bytes": 83,
+      "payload": {}
+    },
+    {
+      "seq": 117,
+      "sent": 71,
+      "delivered": 72,
+      "sender": "D",
+      "receiver": "U3",
+      "kind": "STATE_REQUEST",
+      "job": 2,
+      "attempt": 1,
+      "bytes": 83,
+      "payload": {}
+    },
+    {
+      "seq": 118,
+      "sent": 72,
+      "delivered": 73,
+      "sender": "U2",
+      "receiver": "D",
+      "kind": "STATE",
+      "job": 2,
+      "attempt": 1,
+      "bytes": 105,
+      "payload": {
+        "available": true,
+        "calendar": []
+      }
+    },
+    {
+      "seq": 119,
+      "sent": 72,
+      "delivered": 73,
+      "sender": "U3",
+      "receiver": "D",
+      "kind": "STATE",
+      "job": 2,
+      "attempt": 1,
+      "bytes": 112,
+      "payload": {
+        "available": true,
+        "calendar": [
+          [
+            69,
+            76
+          ]
+        ]
+      }
+    },
+    {
+      "seq": 120,
+      "sent": 73,
+      "delivered": 74,
+      "sender": "D",
+      "receiver": "U2",
+      "kind": "BOOK",
+      "job": 2,
+      "attempt": 1,
+      "bytes": 128,
+      "payload": {
+        "id": 2,
+        "r": 70,
+        "m": 12,
+        "p": 10,
+        "d": 88,
+        "start": 75,
+        "end": 85
+      }
+    },
+    {
+      "seq": 121,
+      "sent": 74,
+      "delivered": 75,
+      "sender": "U2",
+      "receiver": "D",
+      "kind": "ACK",
+      "job": 2,
+      "attempt": 1,
+      "bytes": 92,
+      "payload": {
+        "start": 75,
+        "end": 85
+      }
+    },
+    {
+      "seq": 122,
+      "sent": 75,
+      "delivered": 76,
+      "sender": "U1",
+      "receiver": "D",
+      "kind": "FINISH",
+      "job": 25,
+      "attempt": 1,
+      "bytes": 86,
+      "payload": {
+        "time": 75
+      }
+    },
+    {
+      "seq": 123,
+      "sent": 75,
+      "delivered": 76,
+      "sender": "D",
+      "receiver": "U2",
+      "kind": "STATE_REQUEST",
+      "job": 27,
+      "attempt": 1,
+      "bytes": 84,
+      "payload": {}
+    },
+    {
+      "seq": 124,
+      "sent": 75,
+      "delivered": 76,
+      "sender": "D",
+      "receiver": "U3",
+      "kind": "STATE_REQUEST",
+      "job": 27,
+      "attempt": 1,
+      "bytes": 84,
+      "payload": {}
+    },
+    {
+      "seq": 125,
+      "sent": 75,
+      "delivered": 76,
+      "sender": "U2",
+      "receiver": "D",
+      "kind": "START",
+      "job": 2,
+      "attempt": 1,
+      "bytes": 84,
+      "payload": {
+        "time": 75
+      }
+    },
+    {
+      "seq": 126,
+      "sent": 76,
+      "delivered": 77,
+      "sender": "U3",
+      "receiver": "D",
+      "kind": "FINISH",
+      "job": 28,
+      "attempt": 1,
+      "bytes": 86,
+      "payload": {
+        "time": 76
+      }
+    },
+    {
+      "seq": 127,
+      "sent": 76,
+      "delivered": 77,
+      "sender": "U2",
+      "receiver": "D",
+      "kind": "STATE",
+      "job": 27,
+      "attempt": 1,
+      "bytes": 113,
+      "payload": {
+        "available": true,
+        "calendar": [
+          [
+            75,
+            85
+          ]
+        ]
+      }
+    },
+    {
+      "seq": 128,
+      "sent": 76,
+      "delivered": 77,
+      "sender": "U3",
+      "receiver": "D",
+      "kind": "STATE",
+      "job": 27,
+      "attempt": 1,
+      "bytes": 106,
+      "payload": {
+        "available": true,
+        "calendar": []
+      }
+    },
+    {
+      "seq": 129,
+      "sent": 77,
+      "delivered": 78,
+      "sender": "D",
+      "receiver": "U3",
+      "kind": "BOOK",
+      "job": 27,
+      "attempt": 1,
+      "bytes": 129,
+      "payload": {
+        "id": 27,
+        "r": 69,
+        "m": 12,
+        "p": 4,
+        "d": 90,
+        "start": 79,
+        "end": 83
+      }
+    },
+    {
+      "seq": 130,
+      "sent": 78,
+      "delivered": 79,
+      "sender": "U3",
+      "receiver": "D",
+      "kind": "ACK",
+      "job": 27,
+      "attempt": 1,
+      "bytes": 93,
+      "payload": {
+        "start": 79,
+        "end": 83
+      }
+    },
+    {
+      "seq": 131,
+      "sent": 79,
+      "delivered": 80,
+      "sender": "D",
+      "receiver": "U2",
+      "kind": "STATE_REQUEST",
+      "job": 9,
+      "attempt": 1,
+      "bytes": 83,
+      "payload": {}
+    },
+    {
+      "seq": 132,
+      "sent": 79,
+      "delivered": 80,
+      "sender": "D",
+      "receiver": "U3",
+      "kind": "STATE_REQUEST",
+      "job": 9,
+      "attempt": 1,
+      "bytes": 83,
+      "payload": {}
+    },
+    {
+      "seq": 133,
+      "sent": 79,
+      "delivered": 80,
+      "sender": "U3",
+      "receiver": "D",
+      "kind": "START",
+      "job": 27,
+      "attempt": 1,
+      "bytes": 85,
+      "payload": {
+        "time": 79
+      }
+    },
+    {
+      "seq": 134,
+      "sent": 80,
+      "delivered": 81,
+      "sender": "U2",
+      "receiver": "D",
+      "kind": "STATE",
+      "job": 9,
+      "attempt": 1,
+      "bytes": 112,
+      "payload": {
+        "available": true,
+        "calendar": [
+          [
+            75,
+            85
+          ]
+        ]
+      }
+    },
+    {
+      "seq": 135,
+      "sent": 80,
+      "delivered": 81,
+      "sender": "U3",
+      "receiver": "D",
+      "kind": "STATE",
+      "job": 9,
+      "attempt": 1,
+      "bytes": 112,
+      "payload": {
+        "available": true,
+        "calendar": [
+          [
+            79,
+            83
+          ]
+        ]
+      }
+    },
+    {
+      "seq": 136,
+      "sent": 81,
+      "delivered": 82,
+      "sender": "D",
+      "receiver": "U3",
+      "kind": "BOOK",
+      "job": 9,
+      "attempt": 1,
+      "bytes": 127,
+      "payload": {
+        "id": 9,
+        "r": 78,
+        "m": 12,
+        "p": 8,
+        "d": 91,
+        "start": 83,
+        "end": 91
+      }
+    },
+    {
+      "seq": 137,
+      "sent": 82,
+      "delivered": 83,
+      "sender": "U3",
+      "receiver": "D",
+      "kind": "ACK",
+      "job": 9,
+      "attempt": 1,
+      "bytes": 92,
+      "payload": {
+        "start": 83,
+        "end": 91
+      }
+    },
+    {
+      "seq": 138,
+      "sent": 83,
+      "delivered": 84,
+      "sender": "U3",
+      "receiver": "D",
+      "kind": "FINISH",
+      "job": 27,
+      "attempt": 1,
+      "bytes": 86,
+      "payload": {
+        "time": 83
+      }
+    },
+    {
+      "seq": 139,
+      "sent": 83,
+      "delivered": 84,
+      "sender": "D",
+      "receiver": "U2",
+      "kind": "STATE_REQUEST",
+      "job": 26,
+      "attempt": 1,
+      "bytes": 84,
+      "payload": {}
+    },
+    {
+      "seq": 140,
+      "sent": 83,
+      "delivered": 84,
+      "sender": "D",
+      "receiver": "U3",
+      "kind": "STATE_REQUEST",
+      "job": 26,
+      "attempt": 1,
+      "bytes": 84,
+      "payload": {}
+    },
+    {
+      "seq": 141,
+      "sent": 83,
+      "delivered": 84,
+      "sender": "U3",
+      "receiver": "D",
+      "kind": "START",
+      "job": 9,
+      "attempt": 1,
+      "bytes": 84,
+      "payload": {
+        "time": 83
+      }
+    },
+    {
+      "seq": 142,
+      "sent": 84,
+      "delivered": 85,
+      "sender": "U2",
+      "receiver": "D",
+      "kind": "STATE",
+      "job": 26,
+      "attempt": 1,
+      "bytes": 113,
+      "payload": {
+        "available": true,
+        "calendar": [
+          [
+            75,
+            85
+          ]
+        ]
+      }
+    },
+    {
+      "seq": 143,
+      "sent": 84,
+      "delivered": 85,
+      "sender": "U3",
+      "receiver": "D",
+      "kind": "STATE",
+      "job": 26,
+      "attempt": 1,
+      "bytes": 113,
+      "payload": {
+        "available": true,
+        "calendar": [
+          [
+            83,
+            91
+          ]
+        ]
+      }
+    },
+    {
+      "seq": 144,
+      "sent": 85,
+      "delivered": 86,
+      "sender": "U2",
+      "receiver": "D",
+      "kind": "FINISH",
+      "job": 2,
+      "attempt": 1,
+      "bytes": 85,
+      "payload": {
+        "time": 85
+      }
+    },
+    {
+      "seq": 145,
+      "sent": 85,
+      "delivered": 86,
+      "sender": "D",
+      "receiver": "U2",
+      "kind": "BOOK",
+      "job": 26,
+      "attempt": 1,
+      "bytes": 131,
+      "payload": {
+        "id": 26,
+        "r": 70,
+        "m": 12,
+        "p": 11,
+        "d": 102,
+        "start": 87,
+        "end": 98
+      }
+    },
+    {
+      "seq": 146,
+      "sent": 86,
+      "delivered": 87,
+      "sender": "U2",
+      "receiver": "D",
+      "kind": "ACK",
+      "job": 26,
+      "attempt": 1,
+      "bytes": 93,
+      "payload": {
+        "start": 87,
+        "end": 98
+      }
+    },
+    {
+      "seq": 147,
+      "sent": 87,
+      "delivered": 88,
+      "sender": "D",
+      "receiver": "U3",
+      "kind": "STATE_REQUEST",
+      "job": 29,
+      "attempt": 1,
+      "bytes": 84,
+      "payload": {}
+    },
+    {
+      "seq": 148,
+      "sent": 87,
+      "delivered": 88,
+      "sender": "U2",
+      "receiver": "D",
+      "kind": "START",
+      "job": 26,
+      "attempt": 1,
+      "bytes": 85,
+      "payload": {
+        "time": 87
+      }
+    },
+    {
+      "seq": 149,
+      "sent": 88,
+      "delivered": 89,
+      "sender": "U3",
+      "receiver": "D",
+      "kind": "STATE",
+      "job": 29,
+      "attempt": 1,
+      "bytes": 113,
+      "payload": {
+        "available": true,
+        "calendar": [
+          [
+            83,
+            91
+          ]
+        ]
+      }
+    },
+    {
+      "seq": 150,
+      "sent": 89,
+      "delivered": 90,
+      "sender": "D",
+      "receiver": "U3",
+      "kind": "BOOK",
+      "job": 29,
+      "attempt": 1,
+      "bytes": 132,
+      "payload": {
+        "id": 29,
+        "r": 77,
+        "m": 24,
+        "p": 12,
+        "d": 113,
+        "start": 91,
+        "end": 103
+      }
+    },
+    {
+      "seq": 151,
+      "sent": 90,
+      "delivered": 91,
+      "sender": "U3",
+      "receiver": "D",
+      "kind": "ACK",
+      "job": 29,
+      "attempt": 1,
+      "bytes": 94,
+      "payload": {
+        "start": 91,
+        "end": 103
+      }
+    },
+    {
+      "seq": 152,
+      "sent": 91,
+      "delivered": 92,
+      "sender": "U3",
+      "receiver": "D",
+      "kind": "FINISH",
+      "job": 9,
+      "attempt": 1,
+      "bytes": 85,
+      "payload": {
+        "time": 91
+      }
+    },
+    {
+      "seq": 153,
+      "sent": 91,
+      "delivered": 92,
+      "sender": "D",
+      "receiver": "U3",
+      "kind": "STATE_REQUEST",
+      "job": 24,
+      "attempt": 1,
+      "bytes": 84,
+      "payload": {}
+    },
+    {
+      "seq": 154,
+      "sent": 91,
+      "delivered": 92,
+      "sender": "U3",
+      "receiver": "D",
+      "kind": "START",
+      "job": 29,
+      "attempt": 1,
+      "bytes": 85,
+      "payload": {
+        "time": 91
+      }
+    },
+    {
+      "seq": 155,
+      "sent": 92,
+      "delivered": 93,
+      "sender": "U3",
+      "receiver": "D",
+      "kind": "STATE",
+      "job": 24,
+      "attempt": 1,
+      "bytes": 114,
+      "payload": {
+        "available": true,
+        "calendar": [
+          [
+            91,
+            103
+          ]
+        ]
+      }
+    },
+    {
+      "seq": 156,
+      "sent": 93,
+      "delivered": 94,
+      "sender": "D",
+      "receiver": "U2",
+      "kind": "STATE_REQUEST",
+      "job": 6,
+      "attempt": 1,
+      "bytes": 83,
+      "payload": {}
+    },
+    {
+      "seq": 157,
+      "sent": 93,
+      "delivered": 94,
+      "sender": "D",
+      "receiver": "U3",
+      "kind": "STATE_REQUEST",
+      "job": 6,
+      "attempt": 1,
+      "bytes": 83,
+      "payload": {}
+    },
+    {
+      "seq": 158,
+      "sent": 94,
+      "delivered": 95,
+      "sender": "U2",
+      "receiver": "D",
+      "kind": "STATE",
+      "job": 6,
+      "attempt": 1,
+      "bytes": 112,
+      "payload": {
+        "available": true,
+        "calendar": [
+          [
+            87,
+            98
+          ]
+        ]
+      }
+    },
+    {
+      "seq": 159,
+      "sent": 94,
+      "delivered": 95,
+      "sender": "U3",
+      "receiver": "D",
+      "kind": "STATE",
+      "job": 6,
+      "attempt": 1,
+      "bytes": 113,
+      "payload": {
+        "available": true,
+        "calendar": [
+          [
+            91,
+            103
+          ]
+        ]
+      }
+    },
+    {
+      "seq": 160,
+      "sent": 95,
+      "delivered": 96,
+      "sender": "D",
+      "receiver": "U2",
+      "kind": "BOOK",
+      "job": 6,
+      "attempt": 1,
+      "bytes": 129,
+      "payload": {
+        "id": 6,
+        "r": 93,
+        "m": 12,
+        "p": 4,
+        "d": 102,
+        "start": 98,
+        "end": 102
+      }
+    },
+    {
+      "seq": 161,
+      "sent": 96,
+      "delivered": 97,
+      "sender": "U2",
+      "receiver": "D",
+      "kind": "ACK",
+      "job": 6,
+      "attempt": 1,
+      "bytes": 93,
+      "payload": {
+        "start": 98,
+        "end": 102
+      }
+    },
+    {
+      "seq": 162,
+      "sent": 97,
+      "delivered": 98,
+      "sender": "D",
+      "receiver": "U3",
+      "kind": "STATE_REQUEST",
+      "job": 24,
+      "attempt": 2,
+      "bytes": 84,
+      "payload": {}
+    },
+    {
+      "seq": 163,
+      "sent": 98,
+      "delivered": 99,
+      "sender": "U2",
+      "receiver": "D",
+      "kind": "FINISH",
+      "job": 26,
+      "attempt": 1,
+      "bytes": 86,
+      "payload": {
+        "time": 98
+      }
+    },
+    {
+      "seq": 164,
+      "sent": 98,
+      "delivered": 99,
+      "sender": "U3",
+      "receiver": "D",
+      "kind": "STATE",
+      "job": 24,
+      "attempt": 2,
+      "bytes": 114,
+      "payload": {
+        "available": true,
+        "calendar": [
+          [
+            91,
+            103
+          ]
+        ]
+      }
+    },
+    {
+      "seq": 165,
+      "sent": 98,
+      "delivered": 99,
+      "sender": "U2",
+      "receiver": "D",
+      "kind": "START",
+      "job": 6,
+      "attempt": 1,
+      "bytes": 84,
+      "payload": {
+        "time": 98
+      }
+    },
+    {
+      "seq": 166,
+      "sent": 99,
+      "delivered": 100,
+      "sender": "D",
+      "receiver": "U2",
+      "kind": "STATE_REQUEST",
+      "job": 7,
+      "attempt": 1,
+      "bytes": 83,
+      "payload": {}
+    },
+    {
+      "seq": 167,
+      "sent": 99,
+      "delivered": 100,
+      "sender": "D",
+      "receiver": "U3",
+      "kind": "STATE_REQUEST",
+      "job": 7,
+      "attempt": 1,
+      "bytes": 83,
+      "payload": {}
+    },
+    {
+      "seq": 168,
+      "sent": 100,
+      "delivered": 101,
+      "sender": "U2",
+      "receiver": "D",
+      "kind": "STATE",
+      "job": 7,
+      "attempt": 1,
+      "bytes": 113,
+      "payload": {
+        "available": true,
+        "calendar": [
+          [
+            98,
+            102
+          ]
+        ]
+      }
+    },
+    {
+      "seq": 169,
+      "sent": 100,
+      "delivered": 101,
+      "sender": "U3",
+      "receiver": "D",
+      "kind": "STATE",
+      "job": 7,
+      "attempt": 1,
+      "bytes": 113,
+      "payload": {
+        "available": true,
+        "calendar": [
+          [
+            91,
+            103
+          ]
+        ]
+      }
+    },
+    {
+      "seq": 170,
+      "sent": 101,
+      "delivered": 102,
+      "sender": "D",
+      "receiver": "U2",
+      "kind": "BOOK",
+      "job": 7,
+      "attempt": 1,
+      "bytes": 131,
+      "payload": {
+        "id": 7,
+        "r": 74,
+        "m": 12,
+        "p": 10,
+        "d": 114,
+        "start": 103,
+        "end": 113
+      }
+    },
+    {
+      "seq": 171,
+      "sent": 102,
+      "delivered": 103,
+      "sender": "U2",
+      "receiver": "D",
+      "kind": "FINISH",
+      "job": 6,
+      "attempt": 1,
+      "bytes": 86,
+      "payload": {
+        "time": 102
+      }
+    },
+    {
+      "seq": 172,
+      "sent": 102,
+      "delivered": 103,
+      "sender": "U2",
+      "receiver": "D",
+      "kind": "ACK",
+      "job": 7,
+      "attempt": 1,
+      "bytes": 94,
+      "payload": {
+        "start": 103,
+        "end": 113
+      }
+    },
+    {
+      "seq": 173,
+      "sent": 103,
+      "delivered": 104,
+      "sender": "U3",
+      "receiver": "D",
+      "kind": "FINISH",
+      "job": 29,
+      "attempt": 1,
+      "bytes": 87,
+      "payload": {
+        "time": 103
+      }
+    },
+    {
+      "seq": 174,
+      "sent": 103,
+      "delivered": 104,
+      "sender": "D",
+      "receiver": "U3",
+      "kind": "STATE_REQUEST",
+      "job": 1,
+      "attempt": 1,
+      "bytes": 83,
+      "payload": {}
+    },
+    {
+      "seq": 175,
+      "sent": 103,
+      "delivered": 104,
+      "sender": "U2",
+      "receiver": "D",
+      "kind": "START",
+      "job": 7,
+      "attempt": 1,
+      "bytes": 85,
+      "payload": {
+        "time": 103
+      }
+    },
+    {
+      "seq": 176,
+      "sent": 104,
+      "delivered": 105,
+      "sender": "U3",
+      "receiver": "D",
+      "kind": "STATE",
+      "job": 1,
+      "attempt": 1,
+      "bytes": 105,
+      "payload": {
+        "available": true,
+        "calendar": []
+      }
+    },
+    {
+      "seq": 177,
+      "sent": 105,
+      "delivered": 106,
+      "sender": "D",
+      "receiver": "U3",
+      "kind": "BOOK",
+      "job": 1,
+      "attempt": 1,
+      "bytes": 130,
+      "payload": {
+        "id": 1,
+        "r": 78,
+        "m": 24,
+        "p": 7,
+        "d": 115,
+        "start": 107,
+        "end": 114
+      }
+    },
+    {
+      "seq": 178,
+      "sent": 106,
+      "delivered": 107,
+      "sender": "U3",
+      "receiver": "D",
+      "kind": "ACK",
+      "job": 1,
+      "attempt": 1,
+      "bytes": 94,
+      "payload": {
+        "start": 107,
+        "end": 114
+      }
+    },
+    {
+      "seq": 179,
+      "sent": 107,
+      "delivered": 108,
+      "sender": "D",
+      "receiver": "U3",
+      "kind": "STATE_REQUEST",
+      "job": 15,
+      "attempt": 1,
+      "bytes": 84,
+      "payload": {}
+    },
+    {
+      "seq": 180,
+      "sent": 107,
+      "delivered": 108,
+      "sender": "U3",
+      "receiver": "D",
+      "kind": "START",
+      "job": 1,
+      "attempt": 1,
+      "bytes": 85,
+      "payload": {
+        "time": 107
+      }
+    },
+    {
+      "seq": 181,
+      "sent": 108,
+      "delivered": 109,
+      "sender": "U3",
+      "receiver": "D",
+      "kind": "STATE",
+      "job": 15,
+      "attempt": 1,
+      "bytes": 115,
+      "payload": {
+        "available": true,
+        "calendar": [
+          [
+            107,
+            114
+          ]
+        ]
+      }
+    },
+    {
+      "seq": 182,
+      "sent": 109,
+      "delivered": 110,
+      "sender": "D",
+      "receiver": "U3",
+      "kind": "BOOK",
+      "job": 15,
+      "attempt": 1,
+      "bytes": 132,
+      "payload": {
+        "id": 15,
+        "r": 90,
+        "m": 24,
+        "p": 7,
+        "d": 128,
+        "start": 114,
+        "end": 121
+      }
+    },
+    {
+      "seq": 183,
+      "sent": 110,
+      "delivered": 111,
+      "sender": "U3",
+      "receiver": "D",
+      "kind": "ACK",
+      "job": 15,
+      "attempt": 1,
+      "bytes": 95,
+      "payload": {
+        "start": 114,
+        "end": 121
+      }
+    },
+    {
+      "seq": 184,
+      "sent": 113,
+      "delivered": 114,
+      "sender": "U2",
+      "receiver": "D",
+      "kind": "FINISH",
+      "job": 7,
+      "attempt": 1,
+      "bytes": 86,
+      "payload": {
+        "time": 113
+      }
+    },
+    {
+      "seq": 185,
+      "sent": 114,
+      "delivered": 115,
+      "sender": "U3",
+      "receiver": "D",
+      "kind": "FINISH",
+      "job": 1,
+      "attempt": 1,
+      "bytes": 86,
+      "payload": {
+        "time": 114
+      }
+    },
+    {
+      "seq": 186,
+      "sent": 114,
+      "delivered": 115,
+      "sender": "U3",
+      "receiver": "D",
+      "kind": "START",
+      "job": 15,
+      "attempt": 1,
+      "bytes": 86,
+      "payload": {
+        "time": 114
+      }
+    },
+    {
+      "seq": 187,
+      "sent": 121,
+      "delivered": 122,
+      "sender": "U3",
+      "receiver": "D",
+      "kind": "FINISH",
+      "job": 15,
+      "attempt": 1,
+      "bytes": 87,
+      "payload": {
+        "time": 121
+      }
+    }
+  ],
+  "records": {
+    "1": {
+      "status": "finished",
+      "node": "U3",
+      "start": 107,
+      "end": 114
+    },
+    "2": {
+      "status": "finished",
+      "node": "U2",
+      "start": 75,
+      "end": 85
+    },
+    "3": {
+      "status": "expired",
+      "node": null,
+      "start": null,
+      "end": null
+    },
+    "4": {
+      "status": "expired",
+      "node": null,
+      "start": null,
+      "end": null
+    },
+    "5": {
+      "status": "finished",
+      "node": "U3",
+      "start": 42,
+      "end": 49
+    },
+    "6": {
+      "status": "finished",
+      "node": "U2",
+      "start": 98,
+      "end": 102
+    },
+    "7": {
+      "status": "finished",
+      "node": "U2",
+      "start": 103,
+      "end": 113
+    },
+    "8": {
+      "status": "finished",
+      "node": "U3",
+      "start": 49,
+      "end": 59
+    },
+    "9": {
+      "status": "finished",
+      "node": "U3",
+      "start": 83,
+      "end": 91
+    },
+    "10": {
+      "status": "finished",
+      "node": "U2",
+      "start": 31,
+      "end": 42
+    },
+    "11": {
+      "status": "expired",
+      "node": null,
+      "start": null,
+      "end": null
+    },
+    "12": {
+      "status": "expired",
+      "node": null,
+      "start": null,
+      "end": null
+    },
+    "13": {
+      "status": "finished",
+      "node": "U1",
+      "start": 12,
+      "end": 17
+    },
+    "14": {
+      "status": "finished",
+      "node": "U1",
+      "start": 27,
+      "end": 32
+    },
+    "15": {
+      "status": "finished",
+      "node": "U3",
+      "start": 114,
+      "end": 121
+    },
+    "16": {
+      "status": "expired",
+      "node": null,
+      "start": null,
+      "end": null
+    },
+    "17": {
+      "status": "expired",
+      "node": null,
+      "start": null,
+      "end": null
+    },
+    "18": {
+      "status": "finished",
+      "node": "U3",
+      "start": 59,
+      "end": 65
+    },
+    "19": {
+      "status": "finished",
+      "node": "U1",
+      "start": 35,
+      "end": 47
+    },
+    "20": {
+      "status": "finished",
+      "node": "U2",
+      "start": 59,
+      "end": 71
+    },
+    "21": {
+      "status": "finished",
+      "node": "U2",
+      "start": 54,
+      "end": 57
+    },
+    "22": {
+      "status": "expired",
+      "node": null,
+      "start": null,
+      "end": null
+    },
+    "23": {
+      "status": "expired",
+      "node": null,
+      "start": null,
+      "end": null
+    },
+    "24": {
+      "status": "expired",
+      "node": null,
+      "start": null,
+      "end": null
+    },
+    "25": {
+      "status": "finished",
+      "node": "U1",
+      "start": 63,
+      "end": 75
+    },
+    "26": {
+      "status": "finished",
+      "node": "U2",
+      "start": 87,
+      "end": 98
+    },
+    "27": {
+      "status": "finished",
+      "node": "U3",
+      "start": 79,
+      "end": 83
+    },
+    "28": {
+      "status": "finished",
+      "node": "U3",
+      "start": 69,
+      "end": 76
+    },
+    "29": {
+      "status": "finished",
+      "node": "U3",
+      "start": 91,
+      "end": 103
+    },
+    "30": {
+      "status": "expired",
+      "node": null,
+      "start": null,
+      "end": null
+    }
+  },
+  "physical": [
+    {
+      "job": 10,
+      "attempt": 1,
+      "node": "U1",
+      "memory": 8,
+      "start": 8,
+      "end": 19,
+      "status": "failed",
+      "started": null,
+      "finished": null
+    },
+    {
+      "job": 13,
+      "attempt": 1,
+      "node": "U1",
+      "memory": 8,
+      "start": 12,
+      "end": 17,
+      "status": "finished",
+      "started": 12,
+      "finished": 17
+    },
+    {
+      "job": 14,
+      "attempt": 1,
+      "node": "U1",
+      "memory": 8,
+      "start": 27,
+      "end": 32,
+      "status": "finished",
+      "started": 27,
+      "finished": 32
+    },
+    {
+      "job": 19,
+      "attempt": 1,
+      "node": "U1",
+      "memory": 8,
+      "start": 35,
+      "end": 47,
+      "status": "finished",
+      "started": 35,
+      "finished": 47
+    },
+    {
+      "job": 25,
+      "attempt": 1,
+      "node": "U1",
+      "memory": 8,
+      "start": 63,
+      "end": 75,
+      "status": "finished",
+      "started": 63,
+      "finished": 75
+    },
+    {
+      "job": 10,
+      "attempt": 2,
+      "node": "U2",
+      "memory": 12,
+      "start": 31,
+      "end": 42,
+      "status": "finished",
+      "started": 31,
+      "finished": 42
+    },
+    {
+      "job": 21,
+      "attempt": 1,
+      "node": "U2",
+      "memory": 12,
+      "start": 54,
+      "end": 57,
+      "status": "finished",
+      "started": 54,
+      "finished": 57
+    },
+    {
+      "job": 20,
+      "attempt": 1,
+      "node": "U2",
+      "memory": 12,
+      "start": 59,
+      "end": 71,
+      "status": "finished",
+      "started": 59,
+      "finished": 71
+    },
+    {
+      "job": 2,
+      "attempt": 1,
+      "node": "U2",
+      "memory": 12,
+      "start": 75,
+      "end": 85,
+      "status": "finished",
+      "started": 75,
+      "finished": 85
+    },
+    {
+      "job": 26,
+      "attempt": 1,
+      "node": "U2",
+      "memory": 12,
+      "start": 87,
+      "end": 98,
+      "status": "finished",
+      "started": 87,
+      "finished": 98
+    },
+    {
+      "job": 6,
+      "attempt": 1,
+      "node": "U2",
+      "memory": 12,
+      "start": 98,
+      "end": 102,
+      "status": "finished",
+      "started": 98,
+      "finished": 102
+    },
+    {
+      "job": 7,
+      "attempt": 1,
+      "node": "U2",
+      "memory": 12,
+      "start": 103,
+      "end": 113,
+      "status": "finished",
+      "started": 103,
+      "finished": 113
+    },
+    {
+      "job": 5,
+      "attempt": 1,
+      "node": "U3",
+      "memory": 24,
+      "start": 42,
+      "end": 49,
+      "status": "finished",
+      "started": 42,
+      "finished": 49
+    },
+    {
+      "job": 8,
+      "attempt": 1,
+      "node": "U3",
+      "memory": 24,
+      "start": 49,
+      "end": 59,
+      "status": "finished",
+      "started": 49,
+      "finished": 59
+    },
+    {
+      "job": 18,
+      "attempt": 1,
+      "node": "U3",
+      "memory": 24,
+      "start": 59,
+      "end": 65,
+      "status": "finished",
+      "started": 59,
+      "finished": 65
+    },
+    {
+      "job": 28,
+      "attempt": 1,
+      "node": "U3",
+      "memory": 24,
+      "start": 69,
+      "end": 76,
+      "status": "finished",
+      "started": 69,
+      "finished": 76
+    },
+    {
+      "job": 27,
+      "attempt": 1,
+      "node": "U3",
+      "memory": 24,
+      "start": 79,
+      "end": 83,
+      "status": "finished",
+      "started": 79,
+      "finished": 83
+    },
+    {
+      "job": 9,
+      "attempt": 1,
+      "node": "U3",
+      "memory": 24,
+      "start": 83,
+      "end": 91,
+      "status": "finished",
+      "started": 83,
+      "finished": 91
+    },
+    {
+      "job": 29,
+      "attempt": 1,
+      "node": "U3",
+      "memory": 24,
+      "start": 91,
+      "end": 103,
+      "status": "finished",
+      "started": 91,
+      "finished": 103
+    },
+    {
+      "job": 1,
+      "attempt": 1,
+      "node": "U3",
+      "memory": 24,
+      "start": 107,
+      "end": 114,
+      "status": "finished",
+      "started": 107,
+      "finished": 114
+    },
+    {
+      "job": 15,
+      "attempt": 1,
+      "node": "U3",
+      "memory": 24,
+      "start": 114,
+      "end": 121,
+      "status": "finished",
+      "started": 114,
+      "finished": 121
+    }
+  ],
+  "jobs": [
+    {
+      "id": 1,
+      "r": 78,
+      "m": 24,
+      "p": 7,
+      "d": 115
+    },
+    {
+      "id": 2,
+      "r": 70,
+      "m": 12,
+      "p": 10,
+      "d": 88
+    },
+    {
+      "id": 3,
+      "r": 96,
+      "m": 8,
+      "p": 12,
+      "d": 114
+    },
+    {
+      "id": 4,
+      "r": 72,
+      "m": 8,
+      "p": 6,
+      "d": 83
+    },
+    {
+      "id": 5,
+      "r": 38,
+      "m": 24,
+      "p": 7,
+      "d": 63
+    },
+    {
+      "id": 6,
+      "r": 93,
+      "m": 12,
+      "p": 4,
+      "d": 102
+    },
+    {
+      "id": 7,
+      "r": 74,
+      "m": 12,
+      "p": 10,
+      "d": 114
+    },
+    {
+      "id": 8,
+      "r": 40,
+      "m": 24,
+      "p": 10,
+      "d": 68
+    },
+    {
+      "id": 9,
+      "r": 78,
+      "m": 12,
+      "p": 8,
+      "d": 91
+    },
+    {
+      "id": 10,
+      "r": 4,
+      "m": 8,
+      "p": 11,
+      "d": 42
+    },
+    {
+      "id": 11,
+      "r": 61,
+      "m": 12,
+      "p": 12,
+      "d": 78
+    },
+    {
+      "id": 12,
+      "r": 65,
+      "m": 12,
+      "p": 9,
+      "d": 80
+    },
+    {
+      "id": 13,
+      "r": 8,
+      "m": 8,
+      "p": 5,
+      "d": 32
+    },
+    {
+      "id": 14,
+      "r": 23,
+      "m": 8,
+      "p": 5,
+      "d": 44
+    },
+    {
+      "id": 15,
+      "r": 90,
+      "m": 24,
+      "p": 7,
+      "d": 128
+    },
+    {
+      "id": 16,
+      "r": 68,
+      "m": 24,
+      "p": 12,
+      "d": 85
+    },
+    {
+      "id": 17,
+      "r": 11,
+      "m": 24,
+      "p": 9,
+      "d": 24
+    },
+    {
+      "id": 18,
+      "r": 40,
+      "m": 24,
+      "p": 6,
+      "d": 70
+    },
+    {
+      "id": 19,
+      "r": 30,
+      "m": 8,
+      "p": 12,
+      "d": 70
+    },
+    {
+      "id": 20,
+      "r": 55,
+      "m": 12,
+      "p": 12,
+      "d": 72
+    },
+    {
+      "id": 21,
+      "r": 49,
+      "m": 12,
+      "p": 3,
+      "d": 58
+    },
+    {
+      "id": 22,
+      "r": 60,
+      "m": 24,
+      "p": 4,
+      "d": 70
+    },
+    {
+      "id": 23,
+      "r": 39,
+      "m": 8,
+      "p": 4,
+      "d": 49
+    },
+    {
+      "id": 24,
+      "r": 84,
+      "m": 24,
+      "p": 8,
+      "d": 109
+    },
+    {
+      "id": 25,
+      "r": 56,
+      "m": 8,
+      "p": 12,
+      "d": 95
+    },
+    {
+      "id": 26,
+      "r": 70,
+      "m": 12,
+      "p": 11,
+      "d": 102
+    },
+    {
+      "id": 27,
+      "r": 69,
+      "m": 12,
+      "p": 4,
+      "d": 90
+    },
+    {
+      "id": 28,
+      "r": 64,
+      "m": 8,
+      "p": 7,
+      "d": 76
+    },
+    {
+      "id": 29,
+      "r": 77,
+      "m": 24,
+      "p": 12,
+      "d": 113
+    },
+    {
+      "id": 30,
+      "r": 33,
+      "m": 8,
+      "p": 11,
+      "d": 48
+    }
+  ],
+  "nodes": [
+    {
+      "id": 1,
+      "memory": 8,
+      "available": true,
+      "occupied": []
+    },
+    {
+      "id": 2,
+      "memory": 12,
+      "available": true,
+      "occupied": []
+    },
+    {
+      "id": 3,
+      "memory": 24,
+      "available": true,
+      "occupied": []
+    }
+  ],
+  "horizon": 156
+}

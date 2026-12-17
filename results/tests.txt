@@ -1,0 +1,13 @@
+test_adjacent (test_mas.Tests.test_adjacent) ... ok
+test_delay_and_deadline (test_mas.Tests.test_delay_and_deadline) ... ok
+test_duplicate_and_overlap (test_mas.Tests.test_duplicate_and_overlap) ... ok
+test_gap (test_mas.Tests.test_gap) ... ok
+test_lr1_example (test_mas.Tests.test_lr1_example) ... ok
+test_paired_assignments (test_mas.Tests.test_paired_assignments) ... ok
+test_tie_and_memory (test_mas.Tests.test_tie_and_memory) ... ok
+test_unavailable (test_mas.Tests.test_unavailable) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.079s
+
+OK

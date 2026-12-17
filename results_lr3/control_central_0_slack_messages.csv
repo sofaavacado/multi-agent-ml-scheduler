@@ -1,0 +1,13 @@
+﻿seq,sent,delivered,sender,receiver,kind,job,attempt,bytes,payload
+0,0,0,D,U1,STATE_REQUEST,2,1,83,{}
+1,0,0,U1,D,STATE,2,1,105,"{""available"": true, ""calendar"": []}"
+2,0,0,D,U1,BOOK,2,1,125,"{""id"": 2, ""r"": 0, ""m"": 8, ""p"": 10, ""d"": 10, ""start"": 0, ""end"": 10}"
+3,0,0,U1,D,ACK,2,1,91,"{""start"": 0, ""end"": 10}"
+4,0,0,D,U1,STATE_REQUEST,1,1,83,{}
+5,0,0,U1,D,STATE,1,1,111,"{""available"": true, ""calendar"": [[0, 10]]}"
+6,0,0,D,U1,BOOK,1,1,126,"{""id"": 1, ""r"": 0, ""m"": 8, ""p"": 10, ""d"": 20, ""start"": 10, ""end"": 20}"
+7,0,0,U1,D,ACK,1,1,92,"{""start"": 10, ""end"": 20}"
+8,0,0,U1,D,START,2,1,83,"{""time"": 0}"
+9,10,10,U1,D,FINISH,2,1,85,"{""time"": 10}"
+10,10,10,U1,D,START,1,1,84,"{""time"": 10}"
+11,20,20,U1,D,FINISH,1,1,85,"{""time"": 20}"

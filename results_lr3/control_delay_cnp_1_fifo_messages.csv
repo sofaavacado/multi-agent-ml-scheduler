@@ -1,0 +1,9 @@
+﻿seq,sent,delivered,sender,receiver,kind,job,attempt,bytes,payload
+0,0,1,D,U1,CFP,1,1,105,"{""id"": 1, ""r"": 0, ""m"": 8, ""p"": 10, ""d"": 24}"
+1,1,2,U1,D,PROPOSE,1,1,95,"{""start"": 4, ""end"": 14}"
+2,2,3,D,U1,ACCEPT_PROPOSAL,1,1,136,"{""id"": 1, ""r"": 0, ""m"": 8, ""p"": 10, ""d"": 24, ""start"": 4, ""end"": 14}"
+3,3,4,U1,D,ACK,1,1,91,"{""start"": 4, ""end"": 14}"
+4,4,5,D,U1,CFP,2,1,105,"{""id"": 2, ""r"": 0, ""m"": 8, ""p"": 10, ""d"": 14}"
+5,4,5,U1,D,START,1,1,83,"{""time"": 4}"
+6,5,6,U1,D,REFUSE,2,1,94,"{""reason"": ""no_slot""}"
+7,14,15,U1,D,FINISH,1,1,85,"{""time"": 14}"

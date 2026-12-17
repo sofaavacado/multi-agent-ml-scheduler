@@ -1,0 +1,3 @@
+﻿id,r,m,p,d,group,status,node,start,end
+1,0,8,10,24,flexible,finished,U1,14,24
+2,0,8,10,14,urgent,finished,U1,4,14

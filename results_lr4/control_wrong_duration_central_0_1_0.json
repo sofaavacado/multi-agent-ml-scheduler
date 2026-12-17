@@ -1,0 +1,469 @@
+{
+  "events": [
+    {
+      "time": 0,
+      "event": "injection",
+      "scenario": "wrong_duration",
+      "sender": "D",
+      "receiver": "U1",
+      "kind": "BOOK",
+      "job": 1,
+      "attempt": 1,
+      "payload": {
+        "id": 1,
+        "r": 0,
+        "m": 8,
+        "p": 5,
+        "d": 45,
+        "start": 0,
+        "end": 5
+      }
+    },
+    {
+      "time": 0,
+      "event": "blocked_payload",
+      "job": 1,
+      "attempt": 1
+    },
+    {
+      "time": 1,
+      "event": "local_book",
+      "node": "U1",
+      "job": 1,
+      "attempt": 2,
+      "start": 1,
+      "end": 6
+    },
+    {
+      "time": 1,
+      "event": "local_start",
+      "node": "U1",
+      "job": 1,
+      "attempt": 2
+    },
+    {
+      "time": 6,
+      "event": "local_finish",
+      "node": "U1",
+      "job": 1,
+      "attempt": 2
+    },
+    {
+      "time": 25,
+      "event": "local_book",
+      "node": "U1",
+      "job": 2,
+      "attempt": 1,
+      "start": 25,
+      "end": 29
+    },
+    {
+      "time": 25,
+      "event": "local_start",
+      "node": "U1",
+      "job": 2,
+      "attempt": 1
+    },
+    {
+      "time": 29,
+      "event": "local_finish",
+      "node": "U1",
+      "job": 2,
+      "attempt": 1
+    }
+  ],
+  "messages": [
+    {
+      "seq": 0,
+      "sent": 0,
+      "delivered": 0,
+      "sender": "D",
+      "receiver": "U1",
+      "kind": "STATE_REQUEST",
+      "job": 1,
+      "attempt": 1,
+      "bytes": 83,
+      "payload": {}
+    },
+    {
+      "seq": 1,
+      "sent": 0,
+      "delivered": 0,
+      "sender": "D",
+      "receiver": "U2",
+      "kind": "STATE_REQUEST",
+      "job": 1,
+      "attempt": 1,
+      "bytes": 83,
+      "payload": {}
+    },
+    {
+      "seq": 2,
+      "sent": 0,
+      "delivered": 0,
+      "sender": "U1",
+      "receiver": "D",
+      "kind": "STATE",
+      "job": 1,
+      "attempt": 1,
+      "bytes": 105,
+      "payload": {
+        "available": true,
+        "calendar": []
+      }
+    },
+    {
+      "seq": 3,
+      "sent": 0,
+      "delivered": 0,
+      "sender": "U2",
+      "receiver": "D",
+      "kind": "STATE",
+      "job": 1,
+      "attempt": 1,
+      "bytes": 105,
+      "payload": {
+        "available": true,
+        "calendar": []
+      }
+    },
+    {
+      "seq": 4,
+      "sent": 0,
+      "delivered": null,
+      "sender": "D",
+      "receiver": "U1",
+      "kind": "BOOK",
+      "job": 1,
+      "attempt": 1,
+      "bytes": 123,
+      "payload": {
+        "id": 1,
+        "r": 0,
+        "m": 8,
+        "p": 6,
+        "d": 46,
+        "start": 0,
+        "end": 6
+      },
+      "outcome": "blocked"
+    },
+    {
+      "seq": 5,
+      "sent": 0,
+      "delivered": 0,
+      "sender": "U1",
+      "receiver": "D",
+      "kind": "NACK",
+      "job": 1,
+      "attempt": 1,
+      "bytes": 94,
+      "payload": {
+        "reason": "integrity"
+      }
+    },
+    {
+      "seq": 6,
+      "sent": 1,
+      "delivered": 1,
+      "sender": "D",
+      "receiver": "U1",
+      "kind": "STATE_REQUEST",
+      "job": 1,
+      "attempt": 2,
+      "bytes": 83,
+      "payload": {}
+    },
+    {
+      "seq": 7,
+      "sent": 1,
+      "delivered": 1,
+      "sender": "D",
+      "receiver": "U2",
+      "kind": "STATE_REQUEST",
+      "job": 1,
+      "attempt": 2,
+      "bytes": 83,
+      "payload": {}
+    },
+    {
+      "seq": 8,
+      "sent": 1,
+      "delivered": 1,
+      "sender": "U1",
+      "receiver": "D",
+      "kind": "STATE",
+      "job": 1,
+      "attempt": 2,
+      "bytes": 105,
+      "payload": {
+        "available": true,
+        "calendar": []
+      }
+    },
+    {
+      "seq": 9,
+      "sent": 1,
+      "delivered": 1,
+      "sender": "U2",
+      "receiver": "D",
+      "kind": "STATE",
+      "job": 1,
+      "attempt": 2,
+      "bytes": 105,
+      "payload": {
+        "available": true,
+        "calendar": []
+      }
+    },
+    {
+      "seq": 10,
+      "sent": 1,
+      "delivered": 1,
+      "sender": "D",
+      "receiver": "U1",
+      "kind": "BOOK",
+      "job": 1,
+      "attempt": 2,
+      "bytes": 123,
+      "payload": {
+        "id": 1,
+        "r": 0,
+        "m": 8,
+        "p": 5,
+        "d": 45,
+        "start": 1,
+        "end": 6
+      }
+    },
+    {
+      "seq": 11,
+      "sent": 1,
+      "delivered": 1,
+      "sender": "U1",
+      "receiver": "D",
+      "kind": "ACK",
+      "job": 1,
+      "attempt": 2,
+      "bytes": 90,
+      "payload": {
+        "start": 1,
+        "end": 6
+      }
+    },
+    {
+      "seq": 12,
+      "sent": 1,
+      "delivered": 1,
+      "sender": "U1",
+      "receiver": "D",
+      "kind": "START",
+      "job": 1,
+      "attempt": 2,
+      "bytes": 83,
+      "payload": {
+        "time": 1
+      }
+    },
+    {
+      "seq": 13,
+      "sent": 6,
+      "delivered": 6,
+      "sender": "U1",
+      "receiver": "D",
+      "kind": "FINISH",
+      "job": 1,
+      "attempt": 2,
+      "bytes": 84,
+      "payload": {
+        "time": 6
+      }
+    },
+    {
+      "seq": 14,
+      "sent": 25,
+      "delivered": 25,
+      "sender": "D",
+      "receiver": "U1",
+      "kind": "STATE_REQUEST",
+      "job": 2,
+      "attempt": 1,
+      "bytes": 83,
+      "payload": {}
+    },
+    {
+      "seq": 15,
+      "sent": 25,
+      "delivered": 25,
+      "sender": "D",
+      "receiver": "U2",
+      "kind": "STATE_REQUEST",
+      "job": 2,
+      "attempt": 1,
+      "bytes": 83,
+      "payload": {}
+    },
+    {
+      "seq": 16,
+      "sent": 25,
+      "delivered": 25,
+      "sender": "U1",
+      "receiver": "D",
+      "kind": "STATE",
+      "job": 2,
+      "attempt": 1,
+      "bytes": 105,
+      "payload": {
+        "available": true,
+        "calendar": []
+      }
+    },
+    {
+      "seq": 17,
+      "sent": 25,
+      "delivered": 25,
+      "sender": "U2",
+      "receiver": "D",
+      "kind": "STATE",
+      "job": 2,
+      "attempt": 1,
+      "bytes": 105,
+      "payload": {
+        "available": true,
+        "calendar": []
+      }
+    },
+    {
+      "seq": 18,
+      "sent": 25,
+      "delivered": 25,
+      "sender": "D",
+      "receiver": "U1",
+      "kind": "BOOK",
+      "job": 2,
+      "attempt": 1,
+      "bytes": 126,
+      "payload": {
+        "id": 2,
+        "r": 25,
+        "m": 8,
+        "p": 4,
+        "d": 50,
+        "start": 25,
+        "end": 29
+      }
+    },
+    {
+      "seq": 19,
+      "sent": 25,
+      "delivered": 25,
+      "sender": "U1",
+      "receiver": "D",
+      "kind": "ACK",
+      "job": 2,
+      "attempt": 1,
+      "bytes": 92,
+      "payload": {
+        "start": 25,
+        "end": 29
+      }
+    },
+    {
+      "seq": 20,
+      "sent": 25,
+      "delivered": 25,
+      "sender": "U1",
+      "receiver": "D",
+      "kind": "START",
+      "job": 2,
+      "attempt": 1,
+      "bytes": 84,
+      "payload": {
+        "time": 25
+      }
+    },
+    {
+      "seq": 21,
+      "sent": 29,
+      "delivered": 29,
+      "sender": "U1",
+      "receiver": "D",
+      "kind": "FINISH",
+      "job": 2,
+      "attempt": 1,
+      "bytes": 85,
+      "payload": {
+        "time": 29
+      }
+    }
+  ],
+  "records": {
+    "1": {
+      "status": "finished",
+      "node": "U1",
+      "start": 1,
+      "end": 6
+    },
+    "2": {
+      "status": "finished",
+      "node": "U1",
+      "start": 25,
+      "end": 29
+    }
+  },
+  "physical": [
+    {
+      "job": 1,
+      "attempt": 2,
+      "node": "U1",
+      "memory": 8,
+      "start": 1,
+      "end": 6,
+      "status": "finished",
+      "started": 1,
+      "finished": 6
+    },
+    {
+      "job": 2,
+      "attempt": 1,
+      "node": "U1",
+      "memory": 8,
+      "start": 25,
+      "end": 29,
+      "status": "finished",
+      "started": 25,
+      "finished": 29
+    }
+  ],
+  "jobs": [
+    {
+      "id": 1,
+      "r": 0,
+      "m": 8,
+      "p": 5,
+      "d": 45
+    },
+    {
+      "id": 2,
+      "r": 25,
+      "m": 8,
+      "p": 4,
+      "d": 50
+    }
+  ],
+  "nodes": [
+    {
+      "id": 1,
+      "memory": 8,
+      "available": true,
+      "occupied": []
+    },
+    {
+      "id": 2,
+      "memory": 8,
+      "available": true,
+      "occupied": []
+    }
+  ],
+  "horizon": 74
+}

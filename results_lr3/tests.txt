@@ -1,0 +1,21 @@
+test_control (test_lab3.ConflictTests.test_control) ... ok
+test_control_delay (test_lab3.ConflictTests.test_control_delay) ... ok
+test_lr2_regression (test_lab3.ConflictTests.test_lr2_regression) ... ok
+test_metrics_and_constraints (test_lab3.ConflictTests.test_metrics_and_constraints) ... ok
+test_no_completion (test_lab3.ConflictTests.test_no_completion) ... ok
+test_no_preemption (test_lab3.ConflictTests.test_no_preemption) ... ok
+test_tie (test_lab3.ConflictTests.test_tie) ... ok
+test_unreachable_not_prioritized (test_lab3.ConflictTests.test_unreachable_not_prioritized) ... ok
+test_adjacent (test_mas.Tests.test_adjacent) ... ok
+test_delay_and_deadline (test_mas.Tests.test_delay_and_deadline) ... ok
+test_duplicate_and_overlap (test_mas.Tests.test_duplicate_and_overlap) ... ok
+test_gap (test_mas.Tests.test_gap) ... ok
+test_lr1_example (test_mas.Tests.test_lr1_example) ... ok
+test_paired_assignments (test_mas.Tests.test_paired_assignments) ... ok
+test_tie_and_memory (test_mas.Tests.test_tie_and_memory) ... ok
+test_unavailable (test_mas.Tests.test_unavailable) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 6.341s
+
+OK

@@ -1,0 +1,501 @@
+{
+  "events": [
+    {
+      "time": 0,
+      "event": "injection",
+      "scenario": "silence",
+      "sender": "U1",
+      "receiver": "D",
+      "kind": "PROPOSE",
+      "job": 1,
+      "attempt": 1,
+      "payload": {
+        "start": 0,
+        "end": 5
+      }
+    },
+    {
+      "time": 1,
+      "event": "collect_timeout",
+      "job": 1,
+      "missing": [
+        "U1"
+      ]
+    },
+    {
+      "time": 2,
+      "event": "local_book",
+      "node": "U2",
+      "job": 1,
+      "attempt": 2,
+      "start": 2,
+      "end": 7
+    },
+    {
+      "time": 2,
+      "event": "local_start",
+      "node": "U2",
+      "job": 1,
+      "attempt": 2
+    },
+    {
+      "time": 7,
+      "event": "local_finish",
+      "node": "U2",
+      "job": 1,
+      "attempt": 2
+    },
+    {
+      "time": 9,
+      "event": "node_readmitted",
+      "node": "U1"
+    },
+    {
+      "time": 25,
+      "event": "injection",
+      "scenario": "silence",
+      "sender": "U1",
+      "receiver": "D",
+      "kind": "PROPOSE",
+      "job": 2,
+      "attempt": 1,
+      "payload": {
+        "start": 25,
+        "end": 29
+      }
+    },
+    {
+      "time": 26,
+      "event": "collect_timeout",
+      "job": 2,
+      "missing": [
+        "U1"
+      ]
+    },
+    {
+      "time": 27,
+      "event": "local_book",
+      "node": "U2",
+      "job": 2,
+      "attempt": 2,
+      "start": 27,
+      "end": 31
+    },
+    {
+      "time": 27,
+      "event": "local_start",
+      "node": "U2",
+      "job": 2,
+      "attempt": 2
+    },
+    {
+      "time": 31,
+      "event": "local_finish",
+      "node": "U2",
+      "job": 2,
+      "attempt": 2
+    },
+    {
+      "time": 34,
+      "event": "node_readmitted",
+      "node": "U1"
+    }
+  ],
+  "messages": [
+    {
+      "seq": 0,
+      "sent": 0,
+      "delivered": 0,
+      "sender": "D",
+      "receiver": "U1",
+      "kind": "CFP",
+      "job": 1,
+      "attempt": 1,
+      "bytes": 104,
+      "payload": {
+        "id": 1,
+        "r": 0,
+        "m": 8,
+        "p": 5,
+        "d": 45
+      }
+    },
+    {
+      "seq": 1,
+      "sent": 0,
+      "delivered": 0,
+      "sender": "D",
+      "receiver": "U2",
+      "kind": "CFP",
+      "job": 1,
+      "attempt": 1,
+      "bytes": 104,
+      "payload": {
+        "id": 1,
+        "r": 0,
+        "m": 8,
+        "p": 5,
+        "d": 45
+      }
+    },
+    {
+      "seq": 2,
+      "sent": 0,
+      "delivered": null,
+      "sender": "U1",
+      "receiver": "D",
+      "kind": "PROPOSE",
+      "job": 1,
+      "attempt": 1,
+      "bytes": 94,
+      "payload": {
+        "start": 0,
+        "end": 5
+      },
+      "outcome": "dropped"
+    },
+    {
+      "seq": 3,
+      "sent": 0,
+      "delivered": 0,
+      "sender": "U2",
+      "receiver": "D",
+      "kind": "PROPOSE",
+      "job": 1,
+      "attempt": 1,
+      "bytes": 94,
+      "payload": {
+        "start": 0,
+        "end": 5
+      }
+    },
+    {
+      "seq": 4,
+      "sent": 2,
+      "delivered": 2,
+      "sender": "D",
+      "receiver": "U2",
+      "kind": "CFP",
+      "job": 1,
+      "attempt": 2,
+      "bytes": 104,
+      "payload": {
+        "id": 1,
+        "r": 0,
+        "m": 8,
+        "p": 5,
+        "d": 45
+      }
+    },
+    {
+      "seq": 5,
+      "sent": 2,
+      "delivered": 2,
+      "sender": "U2",
+      "receiver": "D",
+      "kind": "PROPOSE",
+      "job": 1,
+      "attempt": 2,
+      "bytes": 94,
+      "payload": {
+        "start": 2,
+        "end": 7
+      }
+    },
+    {
+      "seq": 6,
+      "sent": 2,
+      "delivered": 2,
+      "sender": "D",
+      "receiver": "U2",
+      "kind": "ACCEPT_PROPOSAL",
+      "job": 1,
+      "attempt": 2,
+      "bytes": 134,
+      "payload": {
+        "id": 1,
+        "r": 0,
+        "m": 8,
+        "p": 5,
+        "d": 45,
+        "start": 2,
+        "end": 7
+      }
+    },
+    {
+      "seq": 7,
+      "sent": 2,
+      "delivered": 2,
+      "sender": "U2",
+      "receiver": "D",
+      "kind": "ACK",
+      "job": 1,
+      "attempt": 2,
+      "bytes": 90,
+      "payload": {
+        "start": 2,
+        "end": 7
+      }
+    },
+    {
+      "seq": 8,
+      "sent": 2,
+      "delivered": 2,
+      "sender": "U2",
+      "receiver": "D",
+      "kind": "START",
+      "job": 1,
+      "attempt": 2,
+      "bytes": 83,
+      "payload": {
+        "time": 2
+      }
+    },
+    {
+      "seq": 9,
+      "sent": 7,
+      "delivered": 7,
+      "sender": "U2",
+      "receiver": "D",
+      "kind": "FINISH",
+      "job": 1,
+      "attempt": 2,
+      "bytes": 84,
+      "payload": {
+        "time": 7
+      }
+    },
+    {
+      "seq": 10,
+      "sent": 25,
+      "delivered": 25,
+      "sender": "D",
+      "receiver": "U2",
+      "kind": "CFP",
+      "job": 2,
+      "attempt": 1,
+      "bytes": 105,
+      "payload": {
+        "id": 2,
+        "r": 25,
+        "m": 8,
+        "p": 4,
+        "d": 50
+      }
+    },
+    {
+      "seq": 11,
+      "sent": 25,
+      "delivered": 25,
+      "sender": "D",
+      "receiver": "U1",
+      "kind": "CFP",
+      "job": 2,
+      "attempt": 1,
+      "bytes": 105,
+      "payload": {
+        "id": 2,
+        "r": 25,
+        "m": 8,
+        "p": 4,
+        "d": 50
+      }
+    },
+    {
+      "seq": 12,
+      "sent": 25,
+      "delivered": 25,
+      "sender": "U2",
+      "receiver": "D",
+      "kind": "PROPOSE",
+      "job": 2,
+      "attempt": 1,
+      "bytes": 96,
+      "payload": {
+        "start": 25,
+        "end": 29
+      }
+    },
+    {
+      "seq": 13,
+      "sent": 25,
+      "delivered": null,
+      "sender": "U1",
+      "receiver": "D",
+      "kind": "PROPOSE",
+      "job": 2,
+      "attempt": 1,
+      "bytes": 96,
+      "payload": {
+        "start": 25,
+        "end": 29
+      },
+      "outcome": "dropped"
+    },
+    {
+      "seq": 14,
+      "sent": 27,
+      "delivered": 27,
+      "sender": "D",
+      "receiver": "U2",
+      "kind": "CFP",
+      "job": 2,
+      "attempt": 2,
+      "bytes": 105,
+      "payload": {
+        "id": 2,
+        "r": 25,
+        "m": 8,
+        "p": 4,
+        "d": 50
+      }
+    },
+    {
+      "seq": 15,
+      "sent": 27,
+      "delivered": 27,
+      "sender": "U2",
+      "receiver": "D",
+      "kind": "PROPOSE",
+      "job": 2,
+      "attempt": 2,
+      "bytes": 96,
+      "payload": {
+        "start": 27,
+        "end": 31
+      }
+    },
+    {
+      "seq": 16,
+      "sent": 27,
+      "delivered": 27,
+      "sender": "D",
+      "receiver": "U2",
+      "kind": "ACCEPT_PROPOSAL",
+      "job": 2,
+      "attempt": 2,
+      "bytes": 137,
+      "payload": {
+        "id": 2,
+        "r": 25,
+        "m": 8,
+        "p": 4,
+        "d": 50,
+        "start": 27,
+        "end": 31
+      }
+    },
+    {
+      "seq": 17,
+      "sent": 27,
+      "delivered": 27,
+      "sender": "U2",
+      "receiver": "D",
+      "kind": "ACK",
+      "job": 2,
+      "attempt": 2,
+      "bytes": 92,
+      "payload": {
+        "start": 27,
+        "end": 31
+      }
+    },
+    {
+      "seq": 18,
+      "sent": 27,
+      "delivered": 27,
+      "sender": "U2",
+      "receiver": "D",
+      "kind": "START",
+      "job": 2,
+      "attempt": 2,
+      "bytes": 84,
+      "payload": {
+        "time": 27
+      }
+    },
+    {
+      "seq": 19,
+      "sent": 31,
+      "delivered": 31,
+      "sender": "U2",
+      "receiver": "D",
+      "kind": "FINISH",
+      "job": 2,
+      "attempt": 2,
+      "bytes": 85,
+      "payload": {
+        "time": 31
+      }
+    }
+  ],
+  "records": {
+    "1": {
+      "status": "finished",
+      "node": "U2",
+      "start": 2,
+      "end": 7
+    },
+    "2": {
+      "status": "finished",
+      "node": "U2",
+      "start": 27,
+      "end": 31
+    }
+  },
+  "physical": [
+    {
+      "job": 1,
+      "attempt": 2,
+      "node": "U2",
+      "memory": 8,
+      "start": 2,
+      "end": 7,
+      "status": "finished",
+      "started": 2,
+      "finished": 7
+    },
+    {
+      "job": 2,
+      "attempt": 2,
+      "node": "U2",
+      "memory": 8,
+      "start": 27,
+      "end": 31,
+      "status": "finished",
+      "started": 27,
+      "finished": 31
+    }
+  ],
+  "jobs": [
+    {
+      "id": 1,
+      "r": 0,
+      "m": 8,
+      "p": 5,
+      "d": 45
+    },
+    {
+      "id": 2,
+      "r": 25,
+      "m": 8,
+      "p": 4,
+      "d": 50
+    }
+  ],
+  "nodes": [
+    {
+      "id": 1,
+      "memory": 8,
+      "available": true,
+      "occupied": []
+    },
+    {
+      "id": 2,
+      "memory": 8,
+      "available": true,
+      "occupied": []
+    }
+  ],
+  "horizon": 74
+}

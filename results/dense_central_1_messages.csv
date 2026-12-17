@@ -1,0 +1,157 @@
+﻿seq,sent,delivered,sender,receiver,kind,job,attempt,bytes,payload
+0,1,2,D,U2,STATE_REQUEST,31,1,84,{}
+1,1,2,D,U3,STATE_REQUEST,31,1,84,{}
+2,1,2,D,U4,STATE_REQUEST,31,1,84,{}
+3,2,3,U2,D,STATE,31,1,106,"{""available"": true, ""calendar"": []}"
+4,2,3,U3,D,STATE,31,1,106,"{""available"": true, ""calendar"": []}"
+5,2,3,U4,D,STATE,31,1,106,"{""available"": true, ""calendar"": []}"
+6,3,4,D,U2,BOOK,31,1,127,"{""id"": 31, ""r"": 1, ""m"": 12, ""p"": 8, ""d"": 21, ""start"": 5, ""end"": 13}"
+7,4,5,U2,D,ACK,31,1,92,"{""start"": 5, ""end"": 13}"
+8,5,6,D,U4,STATE_REQUEST,34,1,84,{}
+9,5,6,U2,D,START,31,1,84,"{""time"": 5}"
+10,6,7,U4,D,STATE,34,1,106,"{""available"": true, ""calendar"": []}"
+11,7,8,D,U1,STATE_REQUEST,33,1,84,{}
+12,7,8,D,U2,STATE_REQUEST,33,1,84,{}
+13,7,8,D,U3,STATE_REQUEST,33,1,84,{}
+14,7,8,D,U4,STATE_REQUEST,33,1,84,{}
+15,8,9,U1,D,STATE,33,1,106,"{""available"": true, ""calendar"": []}"
+16,8,9,U2,D,STATE,33,1,112,"{""available"": true, ""calendar"": [[5, 13]]}"
+17,8,9,U3,D,STATE,33,1,106,"{""available"": true, ""calendar"": []}"
+18,8,9,U4,D,STATE,33,1,106,"{""available"": true, ""calendar"": []}"
+19,9,10,D,U1,BOOK,33,1,127,"{""id"": 33, ""r"": 3, ""m"": 4, ""p"": 9, ""d"": 24, ""start"": 11, ""end"": 20}"
+20,10,11,U1,D,ACK,33,1,93,"{""start"": 11, ""end"": 20}"
+21,11,12,D,U1,STATE_REQUEST,39,1,84,{}
+22,11,12,D,U2,STATE_REQUEST,39,1,84,{}
+23,11,12,D,U3,STATE_REQUEST,39,1,84,{}
+24,11,12,D,U4,STATE_REQUEST,39,1,84,{}
+25,11,12,U1,D,START,33,1,85,"{""time"": 11}"
+26,12,13,U1,D,STATE,39,1,113,"{""available"": true, ""calendar"": [[11, 20]]}"
+27,12,13,U2,D,STATE,39,1,112,"{""available"": true, ""calendar"": [[5, 13]]}"
+28,12,13,U3,D,STATE,39,1,106,"{""available"": true, ""calendar"": []}"
+29,12,13,U4,D,STATE,39,1,106,"{""available"": true, ""calendar"": []}"
+30,13,14,U2,D,FINISH,31,1,86,"{""time"": 13}"
+31,13,14,D,U2,BOOK,39,1,128,"{""id"": 39, ""r"": 3, ""m"": 4, ""p"": 18, ""d"": 45, ""start"": 15, ""end"": 33}"
+32,14,15,U2,D,ACK,39,1,93,"{""start"": 15, ""end"": 33}"
+33,15,16,D,U2,STATE_REQUEST,41,1,84,{}
+34,15,16,D,U3,STATE_REQUEST,41,1,84,{}
+35,15,16,D,U4,STATE_REQUEST,41,1,84,{}
+36,15,16,U2,D,START,39,1,85,"{""time"": 15}"
+37,16,17,U2,D,STATE,41,1,113,"{""available"": true, ""calendar"": [[15, 33]]}"
+38,16,17,U3,D,STATE,41,1,106,"{""available"": true, ""calendar"": []}"
+39,16,17,U4,D,STATE,41,1,106,"{""available"": true, ""calendar"": []}"
+40,17,18,D,U3,BOOK,41,1,129,"{""id"": 41, ""r"": 4, ""m"": 12, ""p"": 16, ""d"": 38, ""start"": 19, ""end"": 35}"
+41,18,19,U3,D,ACK,41,1,93,"{""start"": 19, ""end"": 35}"
+42,19,20,D,U4,STATE_REQUEST,19,1,84,{}
+43,19,20,U3,D,START,41,1,85,"{""time"": 19}"
+44,20,21,U1,D,FINISH,33,1,86,"{""time"": 20}"
+45,20,21,U4,D,STATE,19,1,106,"{""available"": true, ""calendar"": []}"
+46,21,22,D,U4,STATE_REQUEST,24,1,84,{}
+47,22,23,U4,D,STATE,24,1,106,"{""available"": true, ""calendar"": []}"
+48,23,24,D,U4,BOOK,24,1,129,"{""id"": 24, ""r"": 5, ""m"": 24, ""p"": 17, ""d"": 43, ""start"": 25, ""end"": 42}"
+49,24,25,U4,D,ACK,24,1,93,"{""start"": 25, ""end"": 42}"
+50,25,26,D,U1,STATE_REQUEST,6,1,83,{}
+51,25,26,D,U2,STATE_REQUEST,6,1,83,{}
+52,25,26,D,U3,STATE_REQUEST,6,1,83,{}
+53,25,26,D,U4,STATE_REQUEST,6,1,83,{}
+54,25,26,U4,D,START,24,1,85,"{""time"": 25}"
+55,26,27,U1,D,STATE,6,1,105,"{""available"": true, ""calendar"": []}"
+56,26,27,U2,D,STATE,6,1,112,"{""available"": true, ""calendar"": [[15, 33]]}"
+57,26,27,U3,D,STATE,6,1,112,"{""available"": true, ""calendar"": [[19, 35]]}"
+58,26,27,U4,D,STATE,6,1,112,"{""available"": true, ""calendar"": [[25, 42]]}"
+59,27,28,D,U1,STATE_REQUEST,21,1,84,{}
+60,27,28,D,U2,STATE_REQUEST,21,1,84,{}
+61,27,28,D,U3,STATE_REQUEST,21,1,84,{}
+62,27,28,D,U4,STATE_REQUEST,21,1,84,{}
+63,28,29,U1,D,STATE,21,1,106,"{""available"": true, ""calendar"": []}"
+64,28,29,U2,D,STATE,21,1,113,"{""available"": true, ""calendar"": [[15, 33]]}"
+65,28,29,U3,D,STATE,21,1,113,"{""available"": true, ""calendar"": [[19, 35]]}"
+66,28,29,U4,D,STATE,21,1,113,"{""available"": true, ""calendar"": [[25, 42]]}"
+67,29,30,D,U1,BOOK,21,1,128,"{""id"": 21, ""r"": 12, ""m"": 8, ""p"": 6, ""d"": 42, ""start"": 31, ""end"": 37}"
+68,30,31,U1,D,ACK,21,1,93,"{""start"": 31, ""end"": 37}"
+69,31,32,D,U2,STATE_REQUEST,44,1,84,{}
+70,31,32,D,U3,STATE_REQUEST,44,1,84,{}
+71,31,32,D,U4,STATE_REQUEST,44,1,84,{}
+72,31,32,U1,D,START,21,1,85,"{""time"": 31}"
+73,32,33,U2,D,STATE,44,1,113,"{""available"": true, ""calendar"": [[15, 33]]}"
+74,32,33,U3,D,STATE,44,1,113,"{""available"": true, ""calendar"": [[19, 35]]}"
+75,32,33,U4,D,STATE,44,1,113,"{""available"": true, ""calendar"": [[25, 42]]}"
+76,33,34,U2,D,FINISH,39,1,86,"{""time"": 33}"
+77,33,34,D,U2,BOOK,44,1,130,"{""id"": 44, ""r"": 16, ""m"": 12, ""p"": 20, ""d"": 59, ""start"": 35, ""end"": 55}"
+78,34,35,U2,D,ACK,44,1,93,"{""start"": 35, ""end"": 55}"
+79,35,36,U3,D,FINISH,41,1,86,"{""time"": 35}"
+80,35,36,D,U3,STATE_REQUEST,27,1,84,{}
+81,35,36,D,U4,STATE_REQUEST,27,1,84,{}
+82,35,36,U2,D,START,44,1,85,"{""time"": 35}"
+83,36,37,U3,D,STATE,27,1,106,"{""available"": true, ""calendar"": []}"
+84,36,37,U4,D,STATE,27,1,113,"{""available"": true, ""calendar"": [[25, 42]]}"
+85,37,38,U1,D,FINISH,21,1,86,"{""time"": 37}"
+86,37,38,D,U3,BOOK,27,1,130,"{""id"": 27, ""r"": 17, ""m"": 16, ""p"": 20, ""d"": 62, ""start"": 39, ""end"": 59}"
+87,38,39,U3,D,ACK,27,1,93,"{""start"": 39, ""end"": 59}"
+88,39,40,D,U4,STATE_REQUEST,8,1,83,{}
+89,39,40,U3,D,START,27,1,85,"{""time"": 39}"
+90,40,41,U4,D,STATE,8,1,112,"{""available"": true, ""calendar"": [[25, 42]]}"
+91,41,42,D,U1,STATE_REQUEST,32,1,84,{}
+92,41,42,D,U2,STATE_REQUEST,32,1,84,{}
+93,41,42,D,U3,STATE_REQUEST,32,1,84,{}
+94,41,42,D,U4,STATE_REQUEST,32,1,84,{}
+95,42,43,U4,D,FINISH,24,1,86,"{""time"": 42}"
+96,42,43,U1,D,STATE,32,1,106,"{""available"": true, ""calendar"": []}"
+97,42,43,U2,D,STATE,32,1,113,"{""available"": true, ""calendar"": [[35, 55]]}"
+98,42,43,U3,D,STATE,32,1,113,"{""available"": true, ""calendar"": [[39, 59]]}"
+99,42,43,U4,D,STATE,32,1,106,"{""available"": true, ""calendar"": []}"
+100,43,44,D,U2,STATE_REQUEST,3,1,83,{}
+101,43,44,D,U3,STATE_REQUEST,3,1,83,{}
+102,43,44,D,U4,STATE_REQUEST,3,1,83,{}
+103,44,45,U2,D,STATE,3,1,112,"{""available"": true, ""calendar"": [[35, 55]]}"
+104,44,45,U3,D,STATE,3,1,112,"{""available"": true, ""calendar"": [[39, 59]]}"
+105,44,45,U4,D,STATE,3,1,105,"{""available"": true, ""calendar"": []}"
+106,45,46,D,U4,BOOK,3,1,128,"{""id"": 3, ""r"": 30, ""m"": 12, ""p"": 11, ""d"": 62, ""start"": 47, ""end"": 58}"
+107,46,47,U4,D,ACK,3,1,92,"{""start"": 47, ""end"": 58}"
+108,47,48,D,U3,STATE_REQUEST,48,1,84,{}
+109,47,48,D,U4,STATE_REQUEST,48,1,84,{}
+110,47,48,U4,D,START,3,1,84,"{""time"": 47}"
+111,48,49,U3,D,STATE,48,1,113,"{""available"": true, ""calendar"": [[39, 59]]}"
+112,48,49,U4,D,STATE,48,1,113,"{""available"": true, ""calendar"": [[47, 58]]}"
+113,49,50,D,U1,STATE_REQUEST,7,1,83,{}
+114,49,50,D,U2,STATE_REQUEST,7,1,83,{}
+115,49,50,D,U3,STATE_REQUEST,7,1,83,{}
+116,49,50,D,U4,STATE_REQUEST,7,1,83,{}
+117,50,51,U1,D,STATE,7,1,105,"{""available"": true, ""calendar"": []}"
+118,50,51,U2,D,STATE,7,1,112,"{""available"": true, ""calendar"": [[35, 55]]}"
+119,50,51,U3,D,STATE,7,1,112,"{""available"": true, ""calendar"": [[39, 59]]}"
+120,50,51,U4,D,STATE,7,1,112,"{""available"": true, ""calendar"": [[47, 58]]}"
+121,51,52,D,U1,BOOK,7,1,127,"{""id"": 7, ""r"": 35, ""m"": 4, ""p"": 16, ""d"": 69, ""start"": 53, ""end"": 69}"
+122,52,53,U1,D,ACK,7,1,92,"{""start"": 53, ""end"": 69}"
+123,53,54,D,U3,STATE_REQUEST,48,2,84,{}
+124,53,54,D,U4,STATE_REQUEST,48,2,84,{}
+125,53,54,U1,D,START,7,1,84,"{""time"": 53}"
+126,54,55,U3,D,STATE,48,2,113,"{""available"": true, ""calendar"": [[39, 59]]}"
+127,54,55,U4,D,STATE,48,2,113,"{""available"": true, ""calendar"": [[47, 58]]}"
+128,55,56,U2,D,FINISH,44,1,86,"{""time"": 55}"
+129,55,56,D,U2,STATE_REQUEST,17,1,84,{}
+130,55,56,D,U3,STATE_REQUEST,17,1,84,{}
+131,55,56,D,U4,STATE_REQUEST,17,1,84,{}
+132,56,57,U2,D,STATE,17,1,106,"{""available"": true, ""calendar"": []}"
+133,56,57,U3,D,STATE,17,1,113,"{""available"": true, ""calendar"": [[39, 59]]}"
+134,56,57,U4,D,STATE,17,1,113,"{""available"": true, ""calendar"": [[47, 58]]}"
+135,57,58,D,U2,BOOK,17,1,130,"{""id"": 17, ""r"": 35, ""m"": 12, ""p"": 11, ""d"": 70, ""start"": 59, ""end"": 70}"
+136,58,59,U4,D,FINISH,3,1,85,"{""time"": 58}"
+137,58,59,U2,D,ACK,17,1,93,"{""start"": 59, ""end"": 70}"
+138,59,60,U3,D,FINISH,27,1,86,"{""time"": 59}"
+139,59,60,D,U1,STATE_REQUEST,29,1,84,{}
+140,59,60,D,U2,STATE_REQUEST,29,1,84,{}
+141,59,60,D,U3,STATE_REQUEST,29,1,84,{}
+142,59,60,D,U4,STATE_REQUEST,29,1,84,{}
+143,59,60,U2,D,START,17,1,85,"{""time"": 59}"
+144,60,61,U1,D,STATE,29,1,113,"{""available"": true, ""calendar"": [[53, 69]]}"
+145,60,61,U2,D,STATE,29,1,113,"{""available"": true, ""calendar"": [[59, 70]]}"
+146,60,61,U3,D,STATE,29,1,106,"{""available"": true, ""calendar"": []}"
+147,60,61,U4,D,STATE,29,1,106,"{""available"": true, ""calendar"": []}"
+148,61,62,D,U4,STATE_REQUEST,26,1,84,{}
+149,62,63,U4,D,STATE,26,1,106,"{""available"": true, ""calendar"": []}"
+150,63,64,D,U4,BOOK,26,1,130,"{""id"": 26, ""r"": 43, ""m"": 24, ""p"": 18, ""d"": 84, ""start"": 65, ""end"": 83}"
+151,64,65,U4,D,ACK,26,1,93,"{""start"": 65, ""end"": 83}"
+152,65,66,U4,D,START,26,1,85,"{""time"": 65}"
+153,69,70,U1,D,FINISH,7,1,85,"{""time"": 69}"
+154,70,71,U2,D,FINISH,17,1,86,"{""time"": 70}"
+155,83,84,U4,D,FINISH,26,1,86,"{""time"": 83}"

@@ -1,0 +1,47 @@
+﻿seq,sent,delivered,sender,receiver,kind,job,attempt,bytes,payload
+0,0,1,D,U1,STATE_REQUEST,1,1,83,{}
+1,1,2,U1,D,STATE,1,1,105,"{""available"": true, ""calendar"": []}"
+2,2,3,D,U1,BOOK,1,1,123,"{""id"": 1, ""r"": 0, ""m"": 8, ""p"": 4, ""d"": 12, ""start"": 4, ""end"": 8}"
+3,3,4,U1,D,ACK,1,1,90,"{""start"": 4, ""end"": 8}"
+4,4,5,D,U1,STATE_REQUEST,2,1,83,{}
+5,4,5,U1,D,START,1,1,83,"{""time"": 4}"
+6,5,6,U1,D,STATE,2,1,110,"{""available"": true, ""calendar"": [[4, 8]]}"
+7,6,7,D,U1,STATE_REQUEST,3,1,83,{}
+8,7,8,U1,D,STATE,3,1,110,"{""available"": true, ""calendar"": [[4, 8]]}"
+9,8,9,U1,D,FINISH,1,1,84,"{""time"": 8}"
+10,8,9,D,U1,BOOK,3,1,125,"{""id"": 3, ""r"": 0, ""m"": 8, ""p"": 6, ""d"": 25, ""start"": 10, ""end"": 16}"
+11,9,10,U1,D,ACK,3,1,92,"{""start"": 10, ""end"": 16}"
+12,10,11,D,U1,STATE_REQUEST,5,1,83,{}
+13,10,11,U1,D,START,3,1,84,"{""time"": 10}"
+14,11,12,U1,D,STATE,5,1,112,"{""available"": true, ""calendar"": [[10, 16]]}"
+15,12,13,D,U1,BOOK,5,1,126,"{""id"": 5, ""r"": 0, ""m"": 8, ""p"": 10, ""d"": 39, ""start"": 16, ""end"": 26}"
+16,13,14,U1,D,ACK,5,1,92,"{""start"": 16, ""end"": 26}"
+17,14,15,D,U1,STATE_REQUEST,9,1,83,{}
+18,15,16,U1,D,STATE,9,1,120,"{""available"": true, ""calendar"": [[10, 16], [16, 26]]}"
+19,16,17,U1,D,FINISH,3,1,85,"{""time"": 16}"
+20,16,17,D,U1,BOOK,9,1,125,"{""id"": 9, ""r"": 0, ""m"": 8, ""p"": 3, ""d"": 35, ""start"": 26, ""end"": 29}"
+21,16,17,U1,D,START,5,1,84,"{""time"": 16}"
+22,17,18,U1,D,ACK,9,1,92,"{""start"": 26, ""end"": 29}"
+23,18,19,D,U1,STATE_REQUEST,12,1,84,{}
+24,19,20,U1,D,STATE,12,1,121,"{""available"": true, ""calendar"": [[16, 26], [26, 29]]}"
+25,20,21,D,U1,STATE_REQUEST,13,1,84,{}
+26,21,22,U1,D,STATE,13,1,121,"{""available"": true, ""calendar"": [[16, 26], [26, 29]]}"
+27,22,23,D,U1,STATE_REQUEST,18,1,84,{}
+28,23,24,U1,D,STATE,18,1,121,"{""available"": true, ""calendar"": [[16, 26], [26, 29]]}"
+29,24,25,D,U1,STATE_REQUEST,13,2,84,{}
+30,25,26,U1,D,STATE,13,2,121,"{""available"": true, ""calendar"": [[16, 26], [26, 29]]}"
+31,26,27,U1,D,FINISH,5,1,85,"{""time"": 26}"
+32,26,27,D,U1,STATE_REQUEST,20,1,84,{}
+33,26,27,U1,D,START,9,1,84,"{""time"": 26}"
+34,27,28,U1,D,STATE,20,1,113,"{""available"": true, ""calendar"": [[26, 29]]}"
+35,28,29,D,U1,BOOK,20,1,127,"{""id"": 20, ""r"": 0, ""m"": 8, ""p"": 9, ""d"": 44, ""start"": 30, ""end"": 39}"
+36,29,30,U1,D,FINISH,9,1,85,"{""time"": 29}"
+37,29,30,U1,D,ACK,20,1,93,"{""start"": 30, ""end"": 39}"
+38,30,31,D,U1,STATE_REQUEST,22,1,84,{}
+39,30,31,U1,D,START,20,1,85,"{""time"": 30}"
+40,31,32,U1,D,STATE,22,1,113,"{""available"": true, ""calendar"": [[30, 39]]}"
+41,32,33,D,U1,STATE_REQUEST,23,1,84,{}
+42,33,34,U1,D,STATE,23,1,113,"{""available"": true, ""calendar"": [[30, 39]]}"
+43,34,35,D,U1,STATE_REQUEST,22,2,84,{}
+44,35,36,U1,D,STATE,22,2,113,"{""available"": true, ""calendar"": [[30, 39]]}"
+45,39,40,U1,D,FINISH,20,1,86,"{""time"": 39}"

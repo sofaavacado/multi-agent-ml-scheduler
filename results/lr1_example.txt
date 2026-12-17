@@ -1,0 +1,49 @@
+
+ central delay= 1
+{
+  "completed": 1,
+  "total": 1,
+  "completion_rate": 1.0,
+  "avg_wait": 10,
+  "makespan": 40,
+  "messages": 8,
+  "coordination_messages": 6,
+  "coordination_bytes": 607,
+  "coordination_cost": 6.5927734375,
+  "attempts": 1
+}
+ID   r  m  p  d | статус       узел  старт  конец
+ 1   0 12 30  50 | finished     U2    10    40
+  0->  1 D  ->U1  STATE_REQUEST     J1 A1 {}
+  0->  1 D  ->U2  STATE_REQUEST     J1 A1 {}
+  1->  2 U1 ->D   STATE             J1 A1 {'available': True, 'calendar': [(0, 20)]}
+  1->  2 U2 ->D   STATE             J1 A1 {'available': True, 'calendar': [(0, 10)]}
+  2->  3 D  ->U2  BOOK              J1 A1 {'id': 1, 'r': 0, 'm': 12, 'p': 30, 'd': 50, 'start': 10, 'end': 40}
+  3->  4 U2 ->D   ACK               J1 A1 {'start': 10, 'end': 40}
+ 10-> 11 U2 ->D   START             J1 A1 {'time': 10}
+ 40-> 41 U2 ->D   FINISH            J1 A1 {'time': 40}
+
+ cnp delay= 1
+{
+  "completed": 1,
+  "total": 1,
+  "completion_rate": 1.0,
+  "avg_wait": 10,
+  "makespan": 40,
+  "messages": 9,
+  "coordination_messages": 7,
+  "coordination_bytes": 719,
+  "coordination_cost": 7.7021484375,
+  "attempts": 1
+}
+ID   r  m  p  d | статус       узел  старт  конец
+ 1   0 12 30  50 | finished     U2    10    40
+  0->  1 D  ->U1  CFP               J1 A1 {'id': 1, 'r': 0, 'm': 12, 'p': 30, 'd': 50}
+  0->  1 D  ->U2  CFP               J1 A1 {'id': 1, 'r': 0, 'm': 12, 'p': 30, 'd': 50}
+  1->  2 U1 ->D   PROPOSE           J1 A1 {'start': 20, 'end': 50}
+  1->  2 U2 ->D   PROPOSE           J1 A1 {'start': 10, 'end': 40}
+  2->  3 D  ->U1  REJECT_PROPOSAL   J1 A1 {}
+  2->  3 D  ->U2  ACCEPT_PROPOSAL   J1 A1 {'id': 1, 'r': 0, 'm': 12, 'p': 30, 'd': 50, 'start': 10, 'end': 40}
+  3->  4 U2 ->D   ACK               J1 A1 {'start': 10, 'end': 40}
+ 10-> 11 U2 ->D   START             J1 A1 {'time': 10}
+ 40-> 41 U2 ->D   FINISH            J1 A1 {'time': 40}

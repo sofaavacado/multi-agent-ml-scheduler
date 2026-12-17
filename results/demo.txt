@@ -1,0 +1,70 @@
+
+ central delay= 1
+{
+  "completed": 19,
+  "total": 20,
+  "completion_rate": 0.95,
+  "avg_wait": 10.31578947368421,
+  "makespan": 116,
+  "messages": 192,
+  "coordination_messages": 154,
+  "coordination_bytes": 15462,
+  "coordination_cost": 169.099609375,
+  "attempts": 22
+}
+ID   r  m  p  d | статус       узел  старт  конец
+15   8  8 12  42 | finished     U1    12    24
+17  10 12 20  48 | finished     U2    16    36
+ 7  12  4 15  57 | finished     U3    20    35
+19  15 24 15  71 | finished     U4    24    39
+ 5  17  4 13  74 | finished     U1    28    41
+16  18 24 19  54 | expired      None  None  None
+18  38 24 14  89 | finished     U4    42    56
+ 9  40 24 11  96 | finished     U4    56    67
+14  42  8 15  94 | finished     U1    50    65
+ 1  49 16  6  78 | finished     U3    54    60
+13  51  4 20 112 | finished     U2    58    78
+ 2  65 16 17 126 | finished     U3    69    86
+11  66 12  6 112 | finished     U4    73    79
+ 6  68 24  9 101 | finished     U4    79    88
+20  69  8 14 112 | finished     U1    81    95
+10  70 16 19 131 | finished     U3    86    105
+12  70  4  7 115 | finished     U2    89    96
+ 8  71  4 16 115 | finished     U4    93    109
+ 4  74  8  9 107 | finished     U1    97    106
+ 3 100 12 20 146 | finished     U2    104   124
+
+ cnp delay= 1
+{
+  "completed": 19,
+  "total": 20,
+  "completion_rate": 0.95,
+  "avg_wait": 10.31578947368421,
+  "makespan": 116,
+  "messages": 225,
+  "coordination_messages": 187,
+  "coordination_bytes": 19109,
+  "coordination_cost": 205.6611328125,
+  "attempts": 22
+}
+ID   r  m  p  d | статус       узел  старт  конец
+15   8  8 12  42 | finished     U1    12    24
+17  10 12 20  48 | finished     U2    16    36
+ 7  12  4 15  57 | finished     U3    20    35
+19  15 24 15  71 | finished     U4    24    39
+ 5  17  4 13  74 | finished     U1    28    41
+16  18 24 19  54 | expired      None  None  None
+18  38 24 14  89 | finished     U4    42    56
+ 9  40 24 11  96 | finished     U4    56    67
+14  42  8 15  94 | finished     U1    50    65
+ 1  49 16  6  78 | finished     U3    54    60
+13  51  4 20 112 | finished     U2    58    78
+ 2  65 16 17 126 | finished     U3    69    86
+11  66 12  6 112 | finished     U4    73    79
+ 6  68 24  9 101 | finished     U4    79    88
+20  69  8 14 112 | finished     U1    81    95
+10  70 16 19 131 | finished     U3    86    105
+12  70  4  7 115 | finished     U2    89    96
+ 8  71  4 16 115 | finished     U4    93    109
+ 4  74  8  9 107 | finished     U1    97    106
+ 3 100 12 20 146 | finished     U2    104   124
